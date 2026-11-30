@@ -6,6 +6,9 @@ showTableOfContents: false
 ## Zenn
 
 <!-- zenn start -->
+- Nov 30 - [AWS Backup の保持期間設計（法令の保存期間とランサムウェアの潜伏期間から考える）](https://zenn.dev/issy/articles/zenn-backup-retention-design)
+- Nov 30 - [AWS Backup 概要（基本と DR 戦略、PITR）](https://zenn.dev/issy/articles/zenn-backup-overview)
+- Nov 30 - [AWS Backup 応用（Organizations 連携と論理エアギャップボールト）](https://zenn.dev/issy/articles/zenn-backup-advanced)
 - Oct 29 - [CodeCommit の PR を Bedrock で AI レビュー、10 週間・986 回運用して分かったコストと限界](https://zenn.dev/issy/articles/aws-codecommit-pr-agent-bedrock-review)
 - Oct 22 - [PHP2Shell の AWS WAF 緩和ルールを CloudFront と ALB の両方で実機検証した](https://zenn.dev/issy/articles/aws-waf-php2shell-mitigation)
 - Oct 19 - [Lambda Web Functions を CDK でデプロイして、多重実行・スロットリング・リリースを検証した](https://zenn.dev/issy/articles/aws-lambda-web-functions-express)
@@ -23,9 +26,6 @@ showTableOfContents: false
 - May 11 - [【初心者向け】Amazon EBS 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-ebs-overview)
 - May 11 - [【初心者向け】Amazon Athena 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-athena-overview)
 - May 11 - [【初心者向け】AWS Amplify Gen2 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-amplify-overview)
-- Dec 11 - [TEAM for AWS IAM Identity Center 導入ガイド ──(6/6) 監査者向けガイド](https://zenn.dev/issy/articles/zenn-team-04-guides-03-auditor)
-- Dec 11 - [TEAM for AWS IAM Identity Center 導入ガイド ──(5/6) 管理者向けガイド](https://zenn.dev/issy/articles/zenn-team-04-guides-02-administrator)
-- Dec 11 - [TEAM for AWS IAM Identity Center 導入ガイド ──(4/6) 申請者/承認者向けガイド](https://zenn.dev/issy/articles/zenn-team-04-guides-01-requestor-and-approver)
 <!-- zenn end -->
 
 ## Qiita
