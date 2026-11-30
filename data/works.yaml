@@ -72,6 +72,18 @@
     label: "GitHub"
     url: "https://github.com/ishiharatma/aws-vpc-subnet-calculator"
 
+- title: "AWS バックアップ保持期間シミュレーター"
+  description: "ランサムウェアの潜伏期間に対して、バックアップの保持期間で侵入前の状態に戻せるかを確認するツール。Amazon Aurora と Amazon S3 に対応し、保護の構成と攻撃者の権限ごとに復元経路とストレージ容量を表示。日本語・英語対応。"
+  image: "/images/works/aws-backup-retention-simulator.png"
+  tags: ["HTML", "JavaScript", "GitHub Pages", "AWS Backup", "Amazon Aurora", "Amazon S3"]
+  published: 2026-11-30
+  demo:
+    label: "Demo"
+    url: "https://ishiharatma.github.io/aws-backup-retention-simulator/"
+  repo:
+    label: "GitHub"
+    url: "https://github.com/ishiharatma/aws-backup-retention-simulator"
+
 - title: "AWS CDK Reference Architecture"
   description: "AWS CDK を使ったリファレンスアーキテクチャのサンプル集。各種 AWS サービスの構築例をコードで確認できる。"
   image: "/images/works/aws-cdk-reference-architectures.png"
