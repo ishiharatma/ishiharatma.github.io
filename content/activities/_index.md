@@ -30,10 +30,10 @@ showTableOfContents: false
 
 ## Qiita
 <!-- qiita start -->
+- Dec 07 - [さくらのクラウド「ネットワークスイート」は従来のスイッチ構成と何が違うのか(Terraform実装付き)](https://qiita.com/issy929/items/2b56fbf466b2402b0ffe)
 - Nov 18 - [AWS Emulator に実運用レベルの CDK 構成を流して分かった「使える範囲」と落とし穴](https://qiita.com/issy929/items/141d363b6305be6764a7)
 - Aug 31 - [GitHub Actions × AWS OIDC で急に `Not authorized to perform sts:AssumeRoleWithWebIdentity` になった話(原因は Immutable Subject Claim)](https://qiita.com/issy929/items/bb30ea95d8b7bbf71fd1)
 - Jul 23 - [AWS or Amazon Quiz](https://qiita.com/issy929/items/fc5d0b416328c8608a10)
-- Jul 19 - [さくらのクラウド検定アドバンスド、合格率50%の試験で見えた「得点率だけでは分からない弱点」](https://qiita.com/issy929/items/5827cd672ad5582bacb2)
 <!-- qiita end -->
 
 ## Dev.to
