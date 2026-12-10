@@ -84,6 +84,18 @@
     label: "GitHub"
     url: "https://github.com/ishiharatma/aws-backup-retention-simulator"
 
+- title: "cert-quiz-hub"
+  description: "資格試験ごとの学習ガイドと練習問題（クイズアプリ）をまとめた学習ハブ。さくらのAI検定、AWS Certified AI Business Strategist (AIB-C01) に対応。"
+  image: "/images/works/cert-quiz-hub.png"
+  tags: ["HTML", "JavaScript", "Jekyll", "GitHub Pages", "資格学習"]
+  published: 2026-08-25
+  demo:
+    label: "Demo"
+    url: "https://ishiharatma.github.io/cert-quiz-hub/"
+  repo:
+    label: "GitHub"
+    url: "https://github.com/ishiharatma/cert-quiz-hub"
+
 - title: "AWS CDK Reference Architecture"
   description: "AWS CDK を使ったリファレンスアーキテクチャのサンプル集。各種 AWS サービスの構築例をコードで確認できる。"
   image: "/images/works/aws-cdk-reference-architectures.png"
