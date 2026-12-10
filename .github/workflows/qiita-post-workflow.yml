@@ -10,7 +10,6 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.qiita.outputs.changed }}
-      items: ${{ steps.qiita.outputs.items }}
     steps:
       - uses: actions/checkout@v4
       - uses: sarisia/actions-readme-feed@v1
