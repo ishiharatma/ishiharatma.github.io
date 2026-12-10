@@ -1,15 +1,15 @@
 {{ $works := sort .Site.Data.works "published" "desc" }}
 <style>
+  /* テーマ本文の幅制限（max-w-prose）を Works のグリッドを含む要素だけ解除する */
+  .max-w-prose:has(> .works-grid) {
+    max-width: 100%;
+  }
+  /* カード幅 280px を目安に、表示幅に応じて列数を自動調整する */
   .works-grid {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
     gap: 1.5rem;
     margin: 1.5rem 0;
-  }
-  @media (min-width: 768px) {
-    .works-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
   }
 </style>
 <div class="works-grid">
