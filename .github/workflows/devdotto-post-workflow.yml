@@ -10,7 +10,6 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.devdotto.outputs.changed }}
-      items: ${{ steps.devdotto.outputs.items }}
     steps:
       - uses: actions/checkout@v4
       - uses: sarisia/actions-readme-feed@v1
