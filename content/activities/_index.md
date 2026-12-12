@@ -6,6 +6,7 @@ showTableOfContents: false
 ## Zenn
 
 <!-- zenn start -->
+- Dec 12 - [AWS CDK で AWS FIS の実験をコード化し、8 つの構成で障害を注入して分かったこと](https://zenn.dev/issy/articles/zenn-cdk-fis-chaos-engineering)
 - Nov 30 - [AWS Backup の保持期間設計（法令の保存期間とランサムウェアの潜伏期間から考える）](https://zenn.dev/issy/articles/zenn-backup-retention-design)
 - Nov 30 - [AWS Backup 概要（基本と DR 戦略、PITR）](https://zenn.dev/issy/articles/zenn-backup-overview)
 - Nov 30 - [AWS Backup 応用（Organizations 連携と論理エアギャップボールト）](https://zenn.dev/issy/articles/zenn-backup-advanced)
@@ -25,7 +26,6 @@ showTableOfContents: false
 - May 20 - [【実例】AIは忘れる。だから仕様書に全部書く — GitHub Copilot を"記憶喪失"から救う6つのドキュメント管理術](https://zenn.dev/issy/articles/ai-spec-driven-development-knowhow)
 - May 11 - [【初心者向け】Amazon EBS 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-ebs-overview)
 - May 11 - [【初心者向け】Amazon Athena 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-athena-overview)
-- May 11 - [【初心者向け】AWS Amplify Gen2 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-amplify-overview)
 <!-- zenn end -->
 
 ## Qiita
