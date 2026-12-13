@@ -181,10 +181,17 @@ showTableOfContents: true
 
 {{< /accordionItem >}}
 
+{{< accordionItem title="☁️ さくらのクラウド (3)" >}}
+<div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;padding:0.5rem 0;">
+<a><img src="/images/sakura-cloud/1-1-basic-default.png" alt="さくらのクラウド検定 (ベーシック)" style="width:90px;height:90px;margin:0;" /></a>
+<a><img src="/images/sakura-cloud/advanced_90x90.jpg" alt="さくらのクラウド検定 (アドバンスド)" style="width:90px;height:90px;margin:0;" /></a>
+<a><img src="/images/sakura-cloud/ai_90x90.jpg" alt="さくらのAI検定" style="width:90px;height:90px;margin:0;" /></a>
+</div>
+{{< /accordionItem >}}
+
 {{< accordionItem title="📋 Other" >}}
 <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;padding:0.5rem 0;">
 <a href="https://www.openbadge-global.com/api/v1.0/openBadge/v2/Wallet/Public/GetAssertionShare/dy81TXUrTEF2VVA4VkdKTFBVaGpuUT09" target="_blank"><img src="/images/generative-ai-passport-logo-320.jpg" alt="Generative AI Passport" style="width:90px;height:90px;margin:0;" /></a>
-<a><img src="/images/sakura-cloud/1-1-basic-default.png" alt="Sakura Cloud Certification (Basic)" style="width:90px;height:90px;margin:0;" /></a>
 <a>普通自動車第一種運転免許 / Driver's License</a>
 </div>
 {{< /accordionItem >}}
