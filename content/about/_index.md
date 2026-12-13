@@ -5,12 +5,19 @@ showTableOfContents: true
 
 ## Profile<!-- omit in toc -->
 
+<div style="display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;margin:1rem 0;">
+<div style="flex:1 1 320px;min-width:0;">
+
 | key      | value                                                      |
 | -------- | ---------------------------------------------------------- |
 | Name     | TOMOAKI Ishihara                                           |
 | Birthday | September 29th, 1979                                       |
 | Company  | [NTT DATA CCS CORPORATION](https://www.nttdata-ccs.co.jp/) |
 | Position | Cloud Engineer                                             |
+
+</div>
+<img src="/images/icon-cbs.png" alt="AWS Community Builder (DevTools)" style="width:200px;max-width:40%;height:auto;margin:0 auto;" />
+</div>
 
 <!-- ③ 実績数字カード -->
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;margin:2rem 0;">
@@ -104,7 +111,7 @@ showTableOfContents: true
 </div>
 {{< /accordionItem >}}
 
-{{< accordionItem title="🎮 AWS Cloud Quest (7)" >}}
+{{< accordionItem title="🎮 AWS Cloud Quest (8)" >}}
 <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;padding:0.5rem 0;">
 <a href="https://www.credly.com/badges/b967f1e4-9e6e-46d6-9ffb-cdecb437c761/public_url" target="_blank"><img src="/images/aws/aws-cloud-quest-cloud-practitioner(90x90).png" alt="Cloud Quest: Cloud Practitioner" style="width:90px;height:90px;margin:0;" /></a>
 <a href="https://www.credly.com/badges/028ffc84-6d7a-4429-844a-8221ac22f2d8/public_url" target="_blank"><img src="/images/aws/aws-cloud-quest-security(90x90).png" alt="Cloud Quest: Security" style="width:90px;height:90px;margin:0;" /></a>
@@ -113,12 +120,22 @@ showTableOfContents: true
 <a href="https://www.credly.com/badges/4758de7e-52cc-4791-9507-467d83339965/public_url" target="_blank"><img src="/images/aws/aws-cloud-quest-data-analytics(90x90).png" alt="Cloud Quest: Data Analytics" style="width:90px;height:90px;margin:0;" /></a>
 <a href="https://www.credly.com/badges/bc5ebe9a-8942-41f4-bf16-4a99cb0f4a7d/public_url" target="_blank"><img src="/images/aws/aws-cloud-quest-networking(90x90).png" alt="Cloud Quest: Networking" style="width:90px;height:90px;margin:0;" /></a>
 <a href="https://www.credly.com/badges/78b39aff-083b-465a-a61a-38daff1d648d/public_url" target="_blank"><img src="/images/aws/aws-cloud-quest-machine-learning(90x90).png" alt="Cloud Quest: Machine Learning" style="width:90px;height:90px;margin:0;" /></a>
+<a href="https://www.credly.com/badges/aebfdcc3-2118-40f1-9036-8118e7a4d3a0/public_url" target="_blank"><img src="/images/aws/aws-cloud-quest-generative-ai-practitioner-training.png" alt="Cloud Quest: Generative AI Practitioner" style="width:90px;height:90px;margin:0;" /></a>
 </div>
 {{< /accordionItem >}}
 
-{{< accordionItem title="🧩 AWS Microcredentials (1)" >}}
+{{< accordionItem title="🧩 AWS Microcredentials (10)" >}}
 <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;padding:0.5rem 0;">
 <a href="https://www.credly.com/badges/c2bb6821-dec9-403a-9708-62ef4e1f4b3c/public_url" target="_blank"><img src="/images/aws/aws-serverless-demonstrated.png" alt="AWS Serverless Demonstrated" style="width:90px;height:90px;margin:0;" /></a>
+<a href="https://www.credly.com/badges/99036477-3573-4d63-8a76-ef8cfb1d9af8/public_url" target="_blank"><img src="/images/aws/aws-agentic-ai-demonstrated.png" alt="AWS Agentic AI Demonstrated" style="width:90px;height:90px;margin:0;" /></a>
+<a href="https://www.credly.com/badges/dfbe8d33-fdd9-4833-b1be-8d2b4ae92a46/public_url" target="_blank"><img src="/images/aws/aws-application-networking-demonstrated.png" alt="AWS Application Networking Demonstrated" style="width:90px;height:90px;margin:0;" /></a>
+<a href="https://www.credly.com/badges/bcc3532b-3ad1-4c46-a606-917cc7f378ff/public_url" target="_blank"><img src="/images/aws/aws-data-lakehouse-demonstrated.png" alt="AWS Data Lakehouse Demonstrated" style="width:90px;height:90px;margin:0;" /></a>
+<a href="https://www.credly.com/badges/d86b1d24-2db1-467d-9f4f-6d82107b6ffe/public_url" target="_blank"><img src="/images/aws/aws-data-streaming-demonstrated.png" alt="AWS Data Streaming Demonstrated" style="width:90px;height:90px;margin:0;" /></a>
+<a href="https://www.credly.com/badges/5ac8f4bb-023a-4538-a394-a2901c9e9aa3/public_url" target="_blank"><img src="/images/aws/aws-data-visualization-demonstrated.png" alt="AWS Data Visualization Demonstrated" style="width:90px;height:90px;margin:0;" /></a>
+<a href="https://www.credly.com/badges/d0792eb0-e85e-46bc-906d-3ddb6f30e47f/public_url" target="_blank"><img src="/images/aws/aws-databases-for-agentic-ai-demonstrated.png" alt="AWS Databases for Agentic AI Demonstrated" style="width:90px;height:90px;margin:0;" /></a>
+<a href="https://www.credly.com/badges/96610dac-0408-46ee-985b-1ff235ef8806/public_url" target="_blank"><img src="/images/aws/aws-incident-response-demonstrated.png" alt="AWS Incident Response Demonstrated" style="width:90px;height:90px;margin:0;" /></a>
+<a href="https://www.credly.com/badges/3e934d9e-27cb-4969-bc93-d0885737ed30/public_url" target="_blank"><img src="/images/aws/aws-mlops-demonstrated.png" alt="AWS MLOps Demonstrated" style="width:90px;height:90px;margin:0;" /></a>
+<a href="https://www.credly.com/badges/9015dc5d-2c35-40a0-8fb6-2e2aef6f43f8/public_url" target="_blank"><img src="/images/aws/aws-securing-agent-identities-demonstrated.png" alt="AWS Securing Agent Identities Demonstrated" style="width:90px;height:90px;margin:0;" /></a>
 </div>
 {{< /accordionItem >}}
 
