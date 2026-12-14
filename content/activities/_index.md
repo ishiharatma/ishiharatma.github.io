@@ -6,6 +6,15 @@ showTableOfContents: false
 ## Zenn
 
 <!-- zenn start -->
+- Dec 14 - [【初心者向け】Amazon SageMaker 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-sagemaker-overview)
+- Dec 14 - [【初心者向け】Amazon Redshift 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-redshift-overview)
+- Dec 14 - [【初心者向け】AWS Organizations 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-organizations-overview)
+- Dec 14 - [【初心者向け】Amazon EventBridge 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-eventbridge-overview)
+- Dec 14 - [Amazon Aurora のバックアップ課金を理解して保持期間を決める](https://zenn.dev/issy/articles/zenn-aurora-backup-cost)
+- Dec 14 - [【初心者向け】AWS Lambda Web Adapter (LWA) 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-lambda-web-adapter-overview)
+- Dec 14 - [【初心者向け】AWS Lambda MicroVMs 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-lambda-microvms-overview)
+- Dec 14 - [AWS Lambda の 3 つの実行形態比較（Event / Web / MicroVMs）](https://zenn.dev/issy/articles/zenn-lambda-event-vs-web-vs-microvms)
+- Dec 14 - [【初心者向け】AWS Lambda durable functions 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-lambda-durable-functions-overview)
 - Dec 12 - [AWS CDK で AWS FIS の実験をコード化し、8 つの構成で障害を注入して分かったこと](https://zenn.dev/issy/articles/zenn-cdk-fis-chaos-engineering)
 - Nov 30 - [AWS Backup の保持期間設計（法令の保存期間とランサムウェアの潜伏期間から考える）](https://zenn.dev/issy/articles/zenn-backup-retention-design)
 - Nov 30 - [AWS Backup 概要（基本と DR 戦略、PITR）](https://zenn.dev/issy/articles/zenn-backup-overview)
@@ -17,15 +26,6 @@ showTableOfContents: false
 - Sep 27 - [【初心者向け】Amazon EFS 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-efs-overview)
 - Sep 01 - [【初心者向け】AWS Cost Explorer 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-cost-explorer-overview)
 - Sep 01 - [【初心者向け】Amazon Cognito 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-cognito-overview)
-- Sep 01 - [【中級者向け】Amazon EC2 応用！完全ガイド - Nitro・キャパシティ確保・Auto Scaling](https://zenn.dev/issy/articles/zenn-ec2-advanced)
-- Jul 07 - [【初心者向け】AWS IAM Identiry Center 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-iam-identity-center-overview)
-- Jul 07 - [【初心者向け】Amazon EC2 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-ec2-overview)
-- Jul 04 - [【初心者向け】Amazon VPC Lattice 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-vpc-lattice-overview)
-- Jul 04 - [【初心者向け】Amazon VPC 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-vpc-overview)
-- May 28 - [【AWS学習】AWS BuilderCards 2nd Edition 完全ガイド](https://zenn.dev/issy/articles/zenn-aws-buildercards)
-- May 20 - [【実例】AIは忘れる。だから仕様書に全部書く — GitHub Copilot を"記憶喪失"から救う6つのドキュメント管理術](https://zenn.dev/issy/articles/ai-spec-driven-development-knowhow)
-- May 11 - [【初心者向け】Amazon EBS 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-ebs-overview)
-- May 11 - [【初心者向け】Amazon Athena 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-athena-overview)
 <!-- zenn end -->
 
 ## Qiita
