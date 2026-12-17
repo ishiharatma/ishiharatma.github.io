@@ -38,6 +38,11 @@ showTableOfContents: false
 
 ## Dev.to
 <!-- devdotto start -->
+- Dec 17 - [AWS CDK 100 Drill Exercises #025: FIS Chaos Engineering on ECS Fargate + Aurora — the SSM Sidecar Nobody Tells You About](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-025-fis-chaos-engineering-on-ecs-fargate-aurora-the-ssm-sidecar-55bb)
+- Dec 17 - [AWS CDK 100 Drill Exercises #021: Delegating Private Hosted Zones Across VPCs with Route 53 Resolver](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-021-delegating-private-hosted-zones-across-vpcs-with-route-53-resolver-3me5)
+- Dec 17 - [AWS CDK 100 Drill Exercises #024: ALB OIDC Authentication Backed by Keycloak on ECS Fargate](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-024-alb-oidc-authentication-backed-by-keycloak-on-ecs-fargate-21nn)
+- Dec 17 - [AWS CDK 100 Drill Exercises #023: An Amazon Bedrock Agentic Code Review Gate in ECS Fargate CI/CD](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-023-an-amazon-bedrock-agentic-code-review-gate-in-ecs-fargate-cicd-1co)
+- Dec 17 - [AWS CDK 100 Drill Exercises #022: Three Ways to Wire API Gateway to Lambda](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-022-three-ways-to-wire-api-gateway-to-lambda-2al0)
 - Dec 14 - [AWS Well-Architected Framework Now Splits into Cloud Foundations and Cloud Workloads](https://dev.to/aws-builders/aws-well-architected-framework-now-splits-into-cloud-foundations-and-cloud-workloads-43p3)
 - Dec 13 - [AWS CDK 100 Drill Exercises: Index & Progress (#011-#020)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-index-progress-011-020-4j34)
 - Dec 13 - [AWS CDK 100 Drill Exercises #020: Hybrid DNS with Route 53 Resolver Inbound/Outbound Endpoints](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-020-hybrid-dns-with-route-53-resolver-inboundoutbound-endpoints-1p2e)
@@ -45,11 +50,6 @@ showTableOfContents: false
 - Dec 13 - [AWS CDK 100 Drill Exercises #018: One Backup Plan, Four Resource Types — AWS Backup Cross-Region (Tokyo Osaka)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-018-one-backup-plan-four-resource-types-aws-backup-cross-region-5f27)
 - Dec 13 - [AWS CDK 100 Drill Exercises #016: One WAF Report, Two Query Engines — CloudWatch Logs Insights vs Athena UNNEST](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-016-one-waf-report-two-query-engines-cloudwatch-logs-insights-vs-3eap)
 - Dec 13 - [AWS CDK 100 Drill Exercises #015: A Lambda-Free Mock API — Wiring API Gateway Straight Into S3](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-015-a-lambda-free-mock-api-wiring-api-gateway-straight-into-s3-3dhe)
-- Dec 13 - [AWS CDK 100 Drill Exercises #019: One Hub, Three VPCs — a Full Mesh with AWS Transit Gateway](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-019-one-hub-three-vpcs-a-full-mesh-with-aws-transit-gateway-enp)
-- Dec 13 - [AWS CDK 100 Drill Exercises #014: SNS Basic Fan-Out — Five Subscription Protocols, One Topic, and an "Unresolved URL" Error](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-014-sns-basic-fan-out-five-subscription-protocols-one-topic-and-3j6n)
-- Oct 29 - [Automating CodeCommit PR Reviews with Amazon Bedrock: 986 Reviews in 10 Weeks, $0.18 Each, and What We Could Not Measure](https://dev.to/aws-builders/automating-codecommit-pr-reviews-with-amazon-bedrock-986-reviews-in-10-weeks-018-each-and-what-28e6)
-- Oct 22 - [Testing the AWS WAF Mitigations for PHP2Shell on Both CloudFront and an ALB](https://dev.to/aws-builders/testing-the-aws-waf-mitigations-for-php2shell-on-both-cloudfront-and-an-alb-28ng)
-- Aug 29 - [AWS CDK 100 Drill Exercises #013: CloudFront S3 Static Website — Serving a Private Bucket over HTTPS with OAC and Cross-Region WAF](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-013-cloudfront-s3-static-website-serving-a-private-bucket-over-413g)
 <!-- devdotto end -->
 
 ## GitHub
