@@ -97,13 +97,14 @@ showTableOfContents: true
 <a href="https://www.credly.com/badges/7d49f9af-18c3-4dde-853a-9ea33fd00d78/public_url" target="_blank"><img src="/images/aws/aws-certified-sysops-administrator-associate(90x90).png" alt="AWS SysOps Administrator Associate" style="width:90px;height:90px;margin:0;" /></a>
 <a href="https://www.credly.com/badges/7d821faa-b147-4a75-99f6-d31b8636786a/public_url" target="_blank"><img src="/images/aws/aws-certified-ai-practitioner(90x90).png" alt="AWS AI Practitioner" style="width:90px;height:90px;margin:0;" /></a>
 <a href="https://www.credly.com/badges/95657748-4865-46b6-a0c3-e822d47334ee/public_url" target="_blank"><img src="/images/aws/aws-certified-cloud-practitioner(90x90).png" alt="AWS Cloud Practitioner" style="width:90px;height:90px;margin:0;" /></a>
-<a href="https://www.credly.com/badges/89723402-7735-417d-a106-f710c2f3b598/public_url" target="_blank"><img src="/images/aws/aws-certified-advanced-networking-specialty(90x90).png" alt="AWS Advanced Networking Specialty" style="width:90px;height:90px;margin:0;" /></a>
 <a href="https://www.credly.com/badges/7fa93a22-d41f-4bb4-b448-6a2eed1bd848/public_url" target="_blank"><img src="/images/aws/aws-certified-security-specialty(90x90).png" alt="AWS Security Specialty" style="width:90px;height:90px;margin:0;" /></a>
+<a href="https://www.credly.com/badges/88420508-01ac-4c71-bc0b-ba1410a39f96/public_url" target="_blank"><img src="/images/aws/aws-certified-ai-business-strategist.png" alt="AWS Certified AI Business Strategist" style="width:90px;height:90px;margin:0;" /></a>
 </div>
 {{< /accordionItem >}}
 
-{{< accordionItem title="🏅 AWS Certification Retired(4)" open="true" >}}
+{{< accordionItem title="🏅 AWS Certification Retired(5)" open="true" >}}
 <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;padding:0.5rem 0;">
+<a href="https://www.credly.com/badges/89723402-7735-417d-a106-f710c2f3b598/public_url" target="_blank"><img src="/images/aws/aws-certified-advanced-networking-specialty(90x90).png" alt="AWS Advanced Networking Specialty" style="width:90px;height:90px;margin:0;" /></a>
 <a href="https://www.credly.com/badges/57be108d-6997-4334-aa63-257c4fb43a7e/public_url" target="_blank"><img src="/images/aws/aws-certified-database-specialty(90x90).png" alt="AWS Database Specialty" style="width:90px;height:90px;margin:0;" /></a>
 <a href="https://www.credly.com/badges/84364214-cac5-4050-841f-6ffac4f7f72f/public_url" target="_blank"><img src="/images/aws/aws-certified-data-analytics-specialty(90x90).png" alt="AWS Data Analytics Specialty" style="width:90px;height:90px;margin:0;" /></a>
 <a href="https://www.credly.com/badges/ba825004-8b1a-49f8-a266-87d6b3fc8797/public_url" target="_blank"><img src="/images/aws/aws-certified-machine-learning-specialty(90x90).png" alt="AWS Machine Learning Specialty" style="width:90px;height:90px;margin:0;" /></a>
