@@ -7,7 +7,7 @@ on:
       - main  # Set a branch name to trigger deployment
   pull_request:
   schedule:
-    - cron: '* 0 * * *'
+    - cron: '0 0 * * *'
 
 
 jobs:
@@ -24,7 +24,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.158.0'
+          hugo-version: '0.172.3'
           extended: true
 
       - name: Build

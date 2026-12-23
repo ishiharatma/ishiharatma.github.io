@@ -1,4 +1,4 @@
-{{ $works := sort .Site.Data.works "published" "desc" }}
+{{ $works := sort hugo.Data.works "published" "desc" }}
 <style>
   /* テーマ本文の幅制限（max-w-prose）を Works のグリッドを含む要素だけ解除する */
   .max-w-prose:has(> .works-grid) {
