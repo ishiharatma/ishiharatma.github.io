@@ -25,7 +25,7 @@
       url: "https://www.credly.com/badges/e2a7e94d-1b94-4ba8-8ebf-95083fab21b0/public_url"
     - alt: "AWS Developer Associate"
       image: "/images/aws/aws-certified-developer-associate(90x90).png"
-      url: "https://www.credly.com/badges/c9c3cbc4-e32c-45d2-8b0f-c13ccd5cd74d/public_url"
+      url: "https://www.credly.com/badges/b19c1f71-9945-42d8-a51e-d176c91a8f3e/public_url"
     - alt: "AWS Machine Learning Engineer Associate"
       image: "/images/aws/aws-certified-machine-learning-engineer-associate(90x90).png"
       url: "https://www.credly.com/badges/ba825004-8b1a-49f8-a266-87d6b3fc8797/public_url"
@@ -169,7 +169,7 @@
       url: "https://www.credly.com/badges/04670fe9-97f9-4762-b8ed-26ab5dc2faeb/public_url"
     - alt: "AWS SAP on AWS Specialty"
       image: "/images/aws/aws-certified-sap-on-aws-specialty(90x90).png"
-      url: "https://www.credly.com/badges/04670fe9-97f9-4762-b8ed-26ab5dc2faeb/public_url"
+      url: "https://www.credly.com/badges/f5977f16-8340-4fe7-b767-f4332a3b50aa/public_url"
 
 - name: "さくらのクラウド"
   badges:
