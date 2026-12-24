@@ -1,8 +1,8 @@
 # -- Theme Options --
 # colorScheme を変更するだけで全体の色が変わります
 # 選択肢: blowfish, avocado, fire, ocean, slate, forest, princess, neon, bloody, terminal, marvel, noir, autumn, congo, strawberry
-colorScheme = "slate"
-defaultAppearance = "dark"   # light or dark
+colorScheme = "issy"
+defaultAppearance = "light"  # "dark" にすると autoSwitchAppearance に関係なく初回は常にダークになる
 autoSwitchAppearance = true  # ブラウザの設定に従って自動切替
 
 enableSearch = true
@@ -23,7 +23,7 @@ fingerprintAlgorithm = "sha512"
   showScrollToTop = true
 
 [homepage]
-  layout = "profile"
+  layout = "issy"
   showRecent = false
   cardView = false
 

@@ -1,0 +1,7 @@
+{{- /* 絞り込みボタン。引数: all(全件数), items([]{name,count}), label。JavaScript が無効なら表示せず、全件を見せる */ -}}
+<div class="issy-filter" role="group" aria-label="{{ .label }}" data-issy-filter hidden>
+  <button type="button" aria-pressed="true" data-key="">すべて <span>{{ .all }}</span></button>
+  {{ range .items }}<button type="button" aria-pressed="false" data-key="{{ .name }}">{{ .name }} <span>{{ .count }}</span></button>{{ end }}
+</div>
+{{ $js := resources.Get "js/issy-filter.js" | resources.Minify | resources.Fingerprint (site.Params.fingerprintAlgorithm | default "sha512") }}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>

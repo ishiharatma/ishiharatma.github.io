@@ -1,0 +1,25 @@
+{{- $years := slice -}}
+{{- range hugo.Data.profile.awards }}{{ range .years }}{{ $years = $years | append .year }}{{ end }}{{ end -}}
+{{- $years = sort (uniq $years) -}}
+<section class="issy-band"><div class="issy-in">
+  <h2 id="awards">受賞・認定</h2>
+  <div class="issy-awards" style="--years:{{ len $years }}">
+    <div class="issy-awards-head" aria-hidden="true"><span></span>{{ range $years }}<b>{{ . }}</b>{{ end }}</div>
+    {{ range hugo.Data.profile.awards }}
+    {{ $award := . }}
+    <div class="issy-award">
+      <div><h3>{{ .name }}</h3>{{ with .note }}<p>{{ . | markdownify }}</p>{{ end }}</div>
+      {{ range $years }}
+        {{ $hit := where $award.years "year" . }}
+        {{ if $hit }}
+          {{ $y := . }}
+          {{ with index $hit 0 }}
+            {{ if .url }}<a class="issy-pill" href="{{ .url }}" target="_blank" rel="noopener" aria-label="{{ $y }}年 {{ .label }}（発表記事を開く）">{{ .label }}</a>
+            {{ else }}<span class="issy-pill"><span class="sr-only">{{ $y }}年 </span>{{ .label }}</span>{{ end }}
+          {{ end }}
+        {{ else }}<span class="issy-pill issy-pill--none" aria-hidden="true"></span>{{ end }}
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</div></section>

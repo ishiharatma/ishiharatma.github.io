@@ -21,5 +21,6 @@ title = "issy's Portfolio"
     { github = "https://github.com/ishiharatma" },
     { dev = "https://dev.to/issy929" },
     { zenn = "https://zenn.dev/issy" },
+    { qiita = "https://qiita.com/issy929" },
     { rss = "https://zenn.dev/issy/feed" },
   ]

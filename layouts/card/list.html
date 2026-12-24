@@ -1,0 +1,38 @@
+{{- /* デジタル名刺。スマートフォンで見せて QR コードを読み取ってもらう用途。切り替えはラジオボタンと CSS だけで動く */ -}}
+{{ define "main" }}
+{{- $labels := dict "linkedin" "LinkedIn" "x-twitter" "X" "github" "GitHub" "dev" "dev.to" "zenn" "Zenn" "qiita" "Qiita" -}}
+{{- $links := slice (dict "label" "ポートフォリオ" "url" site.Home.Permalink) -}}
+{{- range site.Params.Author.links }}{{ range $k, $u := . }}{{ with index $labels $k }}{{ $links = $links | append (dict "label" . "url" $u) }}{{ end }}{{ end }}{{ end -}}
+<style>{{ range $i, $_ := $links }}{{ if $i }},{{ end }}.issy-card:has(#qr-{{ $i }}:checked) .issy-qr:nth-child({{ add $i 1 }}){{ end }}{display:grid}</style>
+<div class="issy issy-card-page" lang="ja">
+  <div class="issy-in">
+    <div class="issy-card">
+      <div class="issy-card-face">
+        <i class="issy-spot" aria-hidden="true"></i>
+        <div>
+          <h1>{{ range $i, $n := split site.Params.Author.name " " }}{{ if $i }} {{ end }}<span>{{ $n }}</span>{{ end }}</h1>
+          {{ range first 2 hugo.Data.profile.facts }}<p>{{ .value | markdownify }}</p>{{ end }}
+          <ul>
+            {{ range hugo.Data.profile.awards }}{{ $y := .years }}<li>{{ .name }}<br>{{ (index $y 0).year }} – {{ (index (last 1 $y) 0).year }}</li>{{ end }}
+          </ul>
+        </div>
+        {{ partial "issy/img.html" (dict "src" "images/issy/character.png" "class" "issy-character" "alt" "ノートパソコンを持った和装のキャラクター" "eager" true) }}
+      </div>
+      <div class="issy-card-qr">
+        <div class="issy-qrs">
+          {{ range $links }}
+          <div class="issy-qr">
+            {{ with images.QR .url (dict "level" "medium" "scale" 8 "targetDir" "images/qr") }}<img class="nozoom" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="QR コード">{{ end }}
+            <a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}を開く</a>
+          </div>
+          {{ end }}
+        </div>
+        <fieldset>
+          <legend class="sr-only">QR コードのリンク先</legend>
+          {{ range $i, $l := $links }}<input class="sr-only" type="radio" name="qr" id="qr-{{ $i }}"{{ if not $i }} checked{{ end }}><label for="qr-{{ $i }}">{{ $l.label }}</label>{{ end }}
+        </fieldset>
+      </div>
+    </div>
+  </div>
+</div>
+{{ end }}

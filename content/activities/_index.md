@@ -1,7 +1,13 @@
 ---
 title: "Activities"
-showTableOfContents: false
+lead: "Zenn・Qiita・dev.to に書いた記事の新着です。各媒体のフィードから自動で更新しています。"
 ---
+
+<!--
+  このファイルは GitHub Actions（*-post-workflow.yml）が自動更新します。
+  start / end のコメントと「- 月 日 - [タイトル](URL)」の行形式は変えないでください。
+  表示は layouts/activities/list.html が、この一覧を読み取って組み立てています。
+-->
 
 ## Zenn
 
@@ -51,9 +57,3 @@ showTableOfContents: false
 - Dec 13 - [AWS CDK 100 Drill Exercises #016: One WAF Report, Two Query Engines — CloudWatch Logs Insights vs Athena UNNEST](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-016-one-waf-report-two-query-engines-cloudwatch-logs-insights-vs-3eap)
 - Dec 13 - [AWS CDK 100 Drill Exercises #015: A Lambda-Free Mock API — Wiring API Gateway Straight Into S3](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-015-a-lambda-free-mock-api-wiring-api-gateway-straight-into-s3-3dhe)
 <!-- devdotto end -->
-
-## GitHub
-
-[![](https://raw.githubusercontent.com/ishiharatma/ishiharatma/main/profile-summary-card-output/cobalt/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/ishiharatma/ishiharatma/main/profile-summary-card-output/cobalt/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/ishiharatma/ishiharatma/main/profile-summary-card-output/cobalt/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/ishiharatma/ishiharatma/main/profile-summary-card-output/cobalt/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/ishiharatma/ishiharatma/main/profile-summary-card-output/cobalt/4-productive-time.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)

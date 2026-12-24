@@ -1,0 +1,2 @@
+{{- /* 自由記述のセクション。引数: title, alt（true で背景色あり） */ -}}
+<section class="issy-band{{ if .Get "alt" }} issy-alt{{ end }}"><div class="issy-in issy-prose"><h2 id="{{ .Get "title" | anchorize }}">{{ .Get "title" }}</h2>{{ .Inner | markdownify }}</div></section>

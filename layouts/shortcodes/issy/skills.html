@@ -1,0 +1,8 @@
+<section class="issy-band issy-alt"><div class="issy-in">
+  <h2 id="skills">できること</h2>
+  <div class="issy-skills">
+    {{ range hugo.Data.profile.skills }}
+    <div><h3>{{ .title }}</h3><p>{{ .description }}</p><ul class="issy-tags">{{ range .tags }}<li>{{ . }}</li>{{ end }}</ul></div>
+    {{ end }}
+  </div>
+</div></section>

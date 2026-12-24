@@ -1,0 +1,40 @@
+{{ define "main" }}
+{{- $posts := partial "issy/latest-posts.html" -1 -}}
+{{- $items := slice -}}
+{{- range slice "Zenn" "Qiita" "dev.to" }}{{ with where $posts "label" . }}{{ $items = $items | append (dict "name" (index . 0).label "count" (len .)) }}{{ end }}{{ end -}}
+{{- $months := slice -}}
+{{- range $posts }}{{ $m := .date.Format "2006-01" }}{{ if not (in $months $m) }}{{ $months = $months | append $m }}{{ end }}{{ end -}}
+<div class="issy" lang="ja">
+  {{ partial "issy/page-head.html" . }}
+  <section class="issy-band">
+    <div class="issy-in">
+      {{ partial "issy/filter.html" (dict "label" "媒体で絞り込む" "all" (len $posts) "items" $items) }}
+      {{ range $month := $months }}
+      <div class="issy-month" data-issy-group>
+        <h2>{{ (time.AsTime (printf "%s-01" $month)).Format "2006年1月" }}</h2>
+        <ul class="issy-posts">
+          {{ range $posts }}{{ if eq (.date.Format "2006-01") $month }}
+          <li data-kind="{{ .label }}"><time datetime="{{ .date.Format "2006-01-02" }}">{{ .date.Format "01/02" }}</time><b>{{ .label }}</b><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a></li>
+          {{ end }}{{ end }}
+        </ul>
+      </div>
+      {{ end }}
+      <p class="issy-more">これより前の記事：{{ range $i, $l := slice (dict "n" "Zenn" "u" "https://zenn.dev/issy") (dict "n" "Qiita" "u" "https://qiita.com/issy929") (dict "n" "dev.to" "u" "https://dev.to/issy929") }}{{ if $i }} / {{ end }}<a href="{{ .u }}" target="_blank" rel="noopener">{{ .n }}</a>{{ end }}</p>
+    </div>
+  </section>
+  <section class="issy-band issy-alt">
+    <div class="issy-in">
+      <div class="issy-head"><h2>GitHub での活動</h2><a href="https://github.com/ishiharatma" target="_blank" rel="noopener">GitHub を開く</a></div>
+      {{ $base := "https://raw.githubusercontent.com/ishiharatma/ishiharatma/main/profile-summary-card-output" }}
+      <div class="issy-gh">
+        {{ range slice (dict "f" "0-profile-details" "a" "プロフィールとコントリビューションの推移") (dict "f" "1-repos-per-language" "a" "言語別リポジトリ数") (dict "f" "2-most-commit-language" "a" "言語別コミット数") (dict "f" "3-stats" "a" "GitHub の統計") (dict "f" "4-productive-time" "a" "時間帯別コミット数") }}
+        <div>
+          <img class="nozoom issy-light" src="{{ $base }}/default/{{ .f }}.svg" alt="{{ .a }}" loading="lazy">
+          <img class="nozoom issy-dark" src="{{ $base }}/github_dark/{{ .f }}.svg" alt="{{ .a }}" loading="lazy">
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+</div>
+{{ end }}

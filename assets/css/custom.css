@@ -1,0 +1,302 @@
+/* ===== サイト共通 ===== */
+:root {
+  --issy-bg: #fff;
+  --issy-alt: #ececf3;
+  --issy-ink: #101214;
+  --issy-line: #101214;
+  --issy-chip: #fff;
+  --issy-hero: #07a52f;
+  --issy-hero-ink: #101214;
+  --issy-spot: #fff;
+  --issy-none: #a9abb5;
+  --issy-round: "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN", "Zen Kaku Gothic New", sans-serif;
+  --issy-gutter: max(1.25rem, 4vw);
+}
+:root.dark {
+  --issy-bg: #15181b;
+  --issy-alt: #1f2327;
+  --issy-ink: #f1f2f5;
+  --issy-line: #c8c9d3;
+  --issy-chip: transparent;
+  --issy-hero: #07632a;
+  --issy-hero-ink: #fff;
+  --issy-spot: #07a52f;
+  --issy-none: #5b606b;
+}
+body {
+  font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  max-width: none;
+  padding-inline: 0;
+}
+h1, h2, h3 { font-family: var(--issy-round); }
+/* トップ・About 以外は、テーマ標準の本文幅を維持する */
+main:not(:has(.issy)) {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding: 0 clamp(1.5rem, 9vw, 8rem) 3rem;
+}
+.issy-in { max-width: 75rem; margin-inline: auto; position: relative; }
+
+/* ヘッダーの左右を本文の幅に揃える */
+body > header .max-w-7xl { max-width: calc(75rem + 2 * var(--issy-gutter)); padding-inline: var(--issy-gutter); }
+.main-menu > a:first-child { font: 900 1.2rem/1.5 var(--issy-round); }
+
+/* ===== フッター ===== */
+.issy-footer { background: #101214; color: #fff; padding: 3rem var(--issy-gutter); font-size: 1rem; }
+.issy-footer .issy-in { display: grid; grid-template-columns: 1fr auto; gap: .75rem 2rem; align-items: center; }
+.issy-footer ul { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; list-style: none; padding: 0; margin: 0; }
+.issy-footer a { display: inline-block; padding-block: .5rem; }
+.issy-footer a:hover { text-decoration: underline; text-underline-offset: .3em; }
+.issy-footer-name { font: 900 1.4rem/1.3 var(--issy-round); }
+.issy-copy { grid-column: 1 / -1; font-size: .875rem; color: #c8c9d3; }
+
+/* ===== トップ・About ===== */
+body:has(.issy) > header > div:first-child { display: none; } /* 固定ヘッダー分の余白はヒーロー側で確保 */
+.issy { color: var(--issy-ink); font-size: 1.0625rem; font-weight: 500; line-height: 1.75; word-break: auto-phrase; }
+.issy :is(a, h3) { word-break: inherit; }
+.issy h1, .issy h2, .issy h3 { font-weight: 900; line-height: 1.25; }
+.issy h2 { font-size: clamp(1.75rem, 3.2vw, 2.375rem); margin-bottom: 2rem; scroll-margin-top: 5rem; }
+.issy a:focus-visible, .issy-footer a:focus-visible { outline: 3px solid #ff9900; outline-offset: 3px; }
+.issy p a, .issy-list a, .issy-prose a, .issy-facts a { text-decoration: underline; text-underline-offset: .25em; }
+.issy-band { background: var(--issy-bg); padding: clamp(3.5rem, 6vw, 5.5rem) var(--issy-gutter); }
+.issy-band--tight { padding-top: 0; }
+.issy-alt { background: var(--issy-alt); }
+.issy-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 2rem; }
+.issy-head > a { font-weight: 700; margin-bottom: 1.25rem; padding-block: .5rem; }
+.issy-head > a:hover, .issy-posts a:hover, .issy-works a:hover h3 { text-decoration: underline; text-underline-offset: .25em; }
+
+/* ヒーロー */
+.issy-hero { background: var(--issy-hero); color: var(--issy-hero-ink); position: relative; overflow: hidden; padding-inline: var(--issy-gutter); border-bottom: 7px solid #101214; }
+.issy-hero .issy-in { min-height: 43.75rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 36rem); }
+.issy-hero-text { align-self: center; padding-block: 6rem 2.5rem; position: relative; z-index: 2; }
+.issy h1 { font-size: clamp(2.6rem, 5vw, 4.4rem); line-height: 1.18; }
+.issy h1 span { display: inline-block; }
+.issy-hero:not(.issy-hero--compact) h1 span { display: block; }
+.issy-hero-text > p { font-size: 1.3rem; font-weight: 700; max-width: 27em; margin: 1.25rem 0 2rem; }
+.issy-spot { position: absolute; border-radius: 50%; background: var(--issy-spot); }
+.issy-spot--main { width: 41rem; height: 41rem; left: calc(50% + 7rem); top: 6.5rem; }
+.issy-spot--left { width: 19rem; height: 19rem; left: -11rem; bottom: -8rem; }
+.issy-spot--top { width: 13rem; height: 13rem; left: 42%; top: -8rem; }
+.issy-figure { position: relative; }
+.issy-figure img { position: absolute; margin: 0; height: auto; max-width: none; }
+.issy-character { width: 26.9rem; left: 2.2rem; top: 5.75rem; }
+.issy-cloud { width: 9.4rem; left: -5rem; top: 6rem; }
+.issy-dev { width: 8.75rem; right: -.75rem; top: 18.75rem; }
+.issy-btns { display: flex; flex-wrap: wrap; gap: .9rem; }
+.issy-btn { font-weight: 700; padding: .75rem 1.6rem; border: 4px solid #101214; border-radius: 99px; background: #fff; color: #101214; }
+.issy-btn--k { background: #101214; color: #fff; }
+.issy-btn:hover { background: #ececf3; }
+.issy-btn--k:hover { background: #30343c; }
+.issy-hero--compact .issy-in { min-height: 28rem; }
+.issy-hero--compact h1 { font-size: clamp(2.4rem, 4.2vw, 3.6rem); }
+.issy-hero--compact .issy-hero-text > p { font-size: 1.15rem; margin: 1rem 0 1.25rem; }
+.issy-hero--compact .issy-in { grid-template-columns: minmax(0, 1fr) minmax(0, 28rem); }
+.issy-hero--compact .issy-character { width: 24.4rem; left: 1rem; top: 5rem; }
+.issy-hero--compact .issy-spot--main { width: 35rem; height: 35rem; left: calc(50% + 11rem); top: 5.25rem; }
+.issy-hero:is(.issy-hero--compact, .issy-hero--page) .issy-spot--left { width: 14rem; height: 14rem; left: -9.5rem; bottom: -7rem; }
+.issy-facts { display: flex; flex-wrap: wrap; gap: .75rem 2.5rem; margin: 0; }
+.issy-facts dt { font-size: .95rem; }
+.issy-facts dd { margin: 0; font-weight: 700; }
+
+/* 実績の数字 */
+.issy-nums { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; line-height: 1.5; }
+.issy-num { font: 900 3.75rem/1 var(--issy-round); margin-bottom: .6rem; }
+.issy-num small { font-size: 1.6rem; }
+
+/* つくったもの・記事 */
+.issy-works { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; }
+.issy-works img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 4px solid var(--issy-line); border-radius: 1.1rem; margin: 0; }
+.issy-works h3 { font-size: 1.25rem; line-height: 1.4; margin: 1.1rem 0 .5rem; }
+.issy-works p { font-size: 1rem; line-height: 1.7; word-break: normal; }
+.issy-posts { list-style: none; margin: 0; padding: 0; }
+.issy-posts li { display: grid; grid-template-columns: 4rem 4.5rem minmax(0, 1fr); gap: 1.1rem; padding: 1rem 0; border-top: 2px solid var(--issy-line); align-items: baseline; }
+.issy-posts time { font-variant-numeric: tabular-nums; }
+.issy-posts b { font-weight: 700; }
+
+/* できること */
+.issy-skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.75rem 4rem; }
+.issy-skills h3 { font-size: 1.5rem; margin-bottom: .6rem; }
+.issy-tags { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: .9rem 0 0; }
+.issy-tags li { background: var(--issy-chip); border: 2px solid var(--issy-line); border-radius: 99px; padding: .1rem .8rem; font-size: .95rem; font-weight: 700; }
+
+/* 受賞 */
+.issy-awards { display: grid; gap: .9rem; }
+.issy-awards-head, .issy-award { display: grid; grid-template-columns: minmax(0, 1fr) repeat(var(--years), 9.4rem); gap: .75rem; align-items: center; }
+.issy-awards-head b { font: 900 1.4rem/1.3 var(--issy-round); text-align: center; }
+.issy-award h3 { font-size: 1.4rem; }
+.issy-award p { font-size: .95rem; }
+.issy-pill { height: 3.6rem; border-radius: 99px; background: #07a52f; color: #101214; border: 4px solid var(--issy-line); display: grid; place-items: center; font: 900 1.05rem/1 var(--issy-round); }
+a.issy-pill:hover { background: #3fc463; }
+.issy-pill--none { background: none; border: 3px dashed var(--issy-none); }
+
+/* 資格 */
+.issy-badges { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; padding: 0; margin: 0; }
+.issy-badges img { width: 3.9rem; height: 3.9rem; object-fit: contain; margin: 0; }
+.issy-badges img[src*="sakura-cloud"] { border-radius: 50%; }
+.issy-badges--big { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 1.1rem .9rem; margin: 1.5rem 0 2.75rem; }
+.issy-badges--big img { width: 100%; max-width: 7.6rem; height: auto; }
+.issy-badges a { display: block; }
+.issy-badges a:hover img { transform: scale(1.08); }
+.issy-in > h3 { font-size: 1.25rem; }
+.issy-certs { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 1.25rem; border-top: 2px solid var(--issy-line); padding: 1rem 0; align-items: center; }
+.issy .issy-certs h3 { font-family: inherit; font-size: 1.0625rem; font-weight: 700; }
+.issy-list { list-style: none; padding: 0; margin: 0; }
+
+/* 勉強会 */
+.issy-study { display: grid; grid-template-columns: minmax(0, 25rem) minmax(0, 1fr); gap: 4.5rem; align-items: end; }
+.issy-study h2 { margin-bottom: 1rem; }
+.issy-study ol { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); height: 22rem; list-style: none; margin: 0; padding: 0; }
+.issy-study li { display: grid; grid-template-rows: minmax(0, 1fr) auto; align-items: end; text-align: center; font-weight: 700; }
+.issy-study li b { height: var(--h); margin-inline: .7rem; background: #07a52f; color: #101214; border: 5px solid var(--issy-line); border-bottom: 0; border-radius: 1.1rem 1.1rem 0 0; padding-top: .6rem; font: 900 1.6rem/1.3 var(--issy-round); }
+.issy-study li span { border-top: 5px solid var(--issy-line); padding-top: .5rem; font-variant-numeric: tabular-nums; }
+
+/* 歩み */
+.issy-timeline { list-style: none; margin: 0; padding: 0; }
+.issy-timeline > li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 2.25rem; padding-bottom: 2.1rem; position: relative; }
+.issy-timeline > li::before { content: ""; position: absolute; left: 8.56rem; top: .9rem; bottom: -.9rem; width: 5px; background: var(--issy-line); }
+.issy-timeline > li:last-child { padding-bottom: 0; }
+.issy-timeline > li:last-child::before { display: none; }
+.issy-timeline > li::after { content: ""; position: absolute; left: 8rem; top: .5rem; width: 1.45rem; height: 1.45rem; border-radius: 50%; background: #07a52f; border: 5px solid var(--issy-line); }
+.issy-timeline > li > b { font: 900 1.9rem/1.3 var(--issy-round); }
+.issy-timeline ul { list-style: none; margin: 0; padding: .2rem 0 0 1.75rem; }
+.issy-timeline ul li { margin-bottom: .3rem; }
+.issy-prose ul { list-style: disc; padding-left: 1.3em; margin: 0; max-width: 46em; }
+.issy-prose li { margin-bottom: .4rem; }
+
+/* 下層ページの見出し帯 */
+.issy-hero--page .issy-in { min-height: 18rem; grid-template-columns: minmax(0, 1fr) minmax(0, 26rem); }
+.issy-hero--page .issy-hero-text { padding-block: 5rem 1.5rem; }
+.issy-hero--page .issy-hero-text > p { font-size: 1.15rem; margin: .75rem 0 0; }
+.issy-hero--page .issy-character { width: 20rem; left: 2rem; top: 4.75rem; }
+.issy-hero--page .issy-spot--main { width: 30rem; height: 30rem; left: calc(50% + 12rem); top: 5.5rem; }
+
+/* 絞り込み */
+.issy-filter { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 2.25rem; }
+.issy-filter[hidden] { display: none; }
+.issy-filter button { font: inherit; font-weight: 700; min-height: 2.75rem; padding: .3rem 1.2rem; border: 3px solid var(--issy-line); border-radius: 99px; background: var(--issy-chip); color: inherit; cursor: pointer; }
+.issy-filter button span { font-variant-numeric: tabular-nums; font-weight: 500; }
+.issy-filter button[aria-pressed="true"] { background: #07a52f; color: #101214; }
+.issy-filter button:focus-visible { outline: 3px solid #ff9900; outline-offset: 3px; }
+
+/* Works */
+.issy-works--full { gap: 3rem 1.75rem; }
+.issy-works article { display: flex; flex-direction: column; }
+.issy-works [hidden], .issy-posts [hidden], .issy-month[hidden] { display: none; }
+.issy .issy-works h2 { font-size: 1.25rem; line-height: 1.4; margin: 1.1rem 0 .35rem; }
+.issy .issy-works .issy-meta { font-size: .95rem; margin-bottom: .5rem; }
+.issy-meta b { font-weight: 700; margin-right: .9rem; }
+.issy .issy-works .issy-tagline { font-size: .9rem; line-height: 1.6; margin-top: .6rem; }
+.issy-links { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.25rem; margin-top: auto; padding-top: 1rem; }
+.issy-links a:not(.issy-btn) { font-weight: 700; padding-block: .5rem; text-decoration: underline; text-underline-offset: .25em; }
+.issy-links .issy-btn { padding: .4rem 1.4rem; }
+:root.dark .issy-links .issy-btn { background: #07a52f; border-color: #07a52f; color: #101214; }
+:root.dark .issy-links .issy-btn:hover { background: #3fc463; }
+
+/* Activities */
+.issy-month { margin-bottom: 2.75rem; }
+.issy .issy-month h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+.issy-more { border-top: 2px solid var(--issy-line); padding-top: 1.25rem; }
+.issy-gh { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.issy-gh > :first-child { grid-column: 1 / -1; }
+.issy-gh img { width: 100%; height: auto; margin: 0; }
+:root:not(.dark) .issy-dark, :root.dark .issy-light { display: none; }
+
+/* Card */
+main:has(.issy-card-page) { background: var(--issy-alt); }
+.issy-card-page { background: var(--issy-alt); padding: 6.5rem var(--issy-gutter) 5rem; }
+.issy-card { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); max-width: 66rem; margin-inline: auto; border: 6px solid #101214; border-radius: 1.75rem; overflow: hidden; background: #fff; color: #101214; }
+.issy-card-face { background: #07a52f; position: relative; overflow: hidden; padding: 2.5rem 2.25rem; min-height: 36rem; border-right: 6px solid #101214; }
+.issy-card-face > div { position: relative; z-index: 2; }
+.issy-card-face .issy-spot { background: #fff; width: 27rem; height: 27rem; right: -9rem; bottom: -9rem; }
+.issy-card-face h1 { font-size: 2.9rem; margin-bottom: .75rem; }
+.issy-card-face h1 span { display: block; }
+.issy-card-face p { font-weight: 700; font-size: 1.15rem; }
+.issy-card-face ul { list-style: none; margin: 1.5rem 0 0; padding: 0; max-width: 12.5rem; font-size: .95rem; line-height: 1.5; font-weight: 700; }
+.issy-card-face li { margin-bottom: .75rem; }
+.issy-card-face .issy-character { position: absolute; width: 19rem; height: auto; max-width: none; left: auto; right: 1rem; top: 10.5rem; margin: 0; }
+.issy-card-qr { display: flex; flex-direction: column; justify-content: center; gap: 1.5rem; padding: 2rem; }
+.issy-qr { display: none; justify-items: center; gap: .5rem; }
+.issy-qr img { width: min(100%, 19rem); height: auto; margin: 0; image-rendering: pixelated; }
+.issy-qr a { font-weight: 700; padding: .4rem; text-decoration: underline; text-underline-offset: .25em; }
+.issy-card fieldset { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; border: 0; margin: 0; padding: 0; }
+.issy-card label { cursor: pointer; font-weight: 700; padding: .4rem 1rem; border: 3px solid #101214; border-radius: 99px; }
+.issy-card input:checked + label { background: #07a52f; }
+.issy-card input:focus-visible + label { outline: 3px solid #ff9900; outline-offset: 2px; }
+
+/* ===== 中間幅（タブレット） ===== */
+@media (max-width: 1100px) {
+  .issy-hero .issy-in { min-height: 34rem; grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); }
+  .issy-character { width: 21rem; left: 2rem; top: 6rem; }
+  .issy-cloud, .issy-hero .issy-spot--left { display: none; }
+  .issy-dev { width: 6.5rem; right: -1rem; top: 15rem; }
+  .issy-spot--main { width: 30rem; height: 30rem; left: calc(50% + 3rem); top: 7rem; }
+  .issy-hero--compact .issy-in { min-height: 27rem; grid-template-columns: minmax(0, 1fr) minmax(0, 18rem); }
+  .issy-hero--compact .issy-character { width: 19rem; left: 0; top: 6rem; }
+  .issy-hero--compact .issy-spot--main { width: 26rem; height: 26rem; left: auto; right: -5rem; top: 7rem; }
+  .issy-awards-head, .issy-award { grid-template-columns: minmax(0, 1fr) repeat(var(--years), 6.5rem); }
+  .issy-study { gap: 2.5rem; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); }
+  .issy-hero--page .issy-in { min-height: 17rem; grid-template-columns: minmax(0, 1fr) minmax(0, 17rem); }
+  .issy-hero--page .issy-character { width: 16rem; left: 0; top: 5rem; }
+  .issy-hero--page .issy-spot--main { width: 24rem; height: 24rem; left: auto; right: -5rem; top: 6rem; }
+  .issy-card-face .issy-character { width: 13rem; right: -2rem; top: 20.5rem; }
+  .issy-works--full { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* ===== スマートフォン ===== */
+@media (max-width: 767px) {
+  .issy-hero .issy-in, .issy-hero--compact .issy-in { display: block; min-height: 0; }
+  .issy-hero-text { padding: 5.5rem 0 0; }
+  .issy-hero-text > p, .issy-hero--compact .issy-hero-text > p { font-size: 1.0625rem; margin: .9rem 0 1.4rem; }
+  .issy-figure { height: 20rem; width: 21.5rem; max-width: 100%; margin: 1.5rem auto 0; }
+  .issy-hero .issy-character { width: 13.1rem; left: calc(50% - 6.4rem); top: 0; }
+  .issy-cloud { display: block; width: 5.25rem; left: -.25rem; top: 9.5rem; }
+  .issy-dev { width: 5.25rem; right: -.25rem; top: 9.75rem; }
+  .issy-hero .issy-spot--main { width: 20.6rem; height: 20.6rem; left: calc(50% - 10.3rem); right: auto; top: auto; bottom: -4.4rem; }
+  .issy-spot--top { display: none; }
+  .issy-hero--compact .issy-figure { height: 15.5rem; }
+  .issy-hero--compact .issy-character { width: 11.9rem; left: calc(50% - 5.8rem); }
+  .issy-hero--compact .issy-spot--main { width: 18rem; height: 18rem; left: calc(50% - 9rem); }
+  .issy-facts { display: grid; gap: .35rem; }
+  .issy-facts div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: .5rem; align-items: baseline; }
+  .issy-nums { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1rem; }
+  .issy-num { font-size: 2.75rem; }
+  .issy-num small { font-size: 1.25rem; }
+  .issy h2 { margin-bottom: 1.4rem; }
+  .issy-head h2 { margin-bottom: .25rem; }
+  .issy-works, .issy-skills, .issy-study { grid-template-columns: minmax(0, 1fr); }
+  .issy-skills { gap: 2.1rem; }
+  .issy-posts li { grid-template-columns: 3.2rem minmax(0, 1fr); gap: .1rem .75rem; }
+  .issy-posts a { grid-column: 1 / -1; }
+  .issy-awards-head, .issy-award { grid-template-columns: repeat(var(--years), minmax(0, 1fr)); }
+  .issy-awards-head span { display: none; }
+  .issy-award > div { grid-column: 1 / -1; margin-top: .75rem; }
+  .issy-pill { height: 2.9rem; }
+  .issy-badges--big { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .issy-badges img:not(.issy-badges--big img) { width: 3.2rem; height: 3.2rem; }
+  .issy-certs { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+  .issy-study ol { height: 15rem; }
+  .issy-study li b { margin-inline: .3rem; font-size: 1.2rem; }
+  .issy-timeline > li { grid-template-columns: minmax(0, 1fr); gap: .3rem; padding-left: 2.4rem; }
+  .issy-timeline > li::before { left: .56rem; }
+  .issy-timeline > li::after { left: 0; }
+  .issy-timeline ul { padding: 0; }
+  .issy-footer .issy-in { grid-template-columns: minmax(0, 1fr); }
+  .issy-hero--page .issy-in { display: grid; min-height: 13.5rem; grid-template-columns: minmax(0, 1fr) 7.5rem; }
+  .issy-hero--page .issy-hero-text { padding: 5rem 0 1.5rem; }
+  .issy-hero--page .issy-hero-text > p { font-size: 1rem; margin: .5rem 0 0; }
+  .issy-hero--page .issy-figure { height: auto; width: auto; margin: 0; }
+  .issy-hero--page .issy-character { width: 9rem; left: .25rem; top: 5.25rem; }
+  .issy-hero--page .issy-spot--main { width: 13rem; height: 13rem; left: auto; right: -3.5rem; top: 6rem; bottom: auto; }
+  .issy-gh { grid-template-columns: minmax(0, 1fr); }
+  .issy-card-page { padding: 5rem 1rem 2rem; }
+  .issy-card { grid-template-columns: minmax(0, 1fr); border-width: 5px; }
+  .issy-card-face { min-height: 0; padding: 1.1rem 1.25rem; border-right: 0; border-bottom: 5px solid #101214; }
+  .issy-card-face h1 { font-size: 1.9rem; margin-bottom: .4rem; }
+  .issy-card-face p { font-size: 1rem; line-height: 1.5; }
+  .issy-card-face ul { display: none; }
+  .issy-card-face .issy-character { width: 9rem; right: .25rem; top: .75rem; }
+  .issy-card-face .issy-spot { width: 12rem; height: 12rem; right: -2rem; bottom: -5rem; }
+  .issy-card-qr { padding: .75rem 1rem 1.25rem; gap: .75rem; }
+  .issy-qr { gap: 0; }
+  .issy-qr img { width: min(100%, 17rem); }
+}

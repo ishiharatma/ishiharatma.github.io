@@ -1,0 +1,5 @@
+{{- /* assets の画像を WebP に変換して出力する。引数: src, class, alt, eager */ -}}
+{{- with resources.Get .src -}}
+{{- $w := .Process "webp q88" -}}
+<img class="{{ $.class }} nozoom" src="{{ $w.RelPermalink }}" width="{{ $w.Width }}" height="{{ $w.Height }}" alt="{{ $.alt }}"{{ if $.eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
+{{- end -}}

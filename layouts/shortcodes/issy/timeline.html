@@ -1,0 +1,8 @@
+<section class="issy-band issy-alt"><div class="issy-in">
+  <h2 id="history">歩み</h2>
+  <ol class="issy-timeline">
+    {{ range hugo.Data.profile.timeline }}
+    <li><b>{{ .year }}</b><ul>{{ range .items }}<li>{{ . | markdownify }}</li>{{ end }}</ul></li>
+    {{ end }}
+  </ol>
+</div></section>

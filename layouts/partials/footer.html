@@ -1,0 +1,12 @@
+{{- /* サイト共通フッター。リンクは languages.en.toml の [params.author] links を使う */ -}}
+{{- $labels := dict "linkedin" "LinkedIn" "x-twitter" "X" "github" "GitHub" "dev" "dev.to" "zenn" "Zenn" "qiita" "Qiita" "rss" "RSS" -}}
+<footer id="site-footer" class="issy-footer print:hidden">
+  <div class="issy-in">
+    <p class="issy-footer-name">{{ site.Title }}</p>
+    <ul>
+      {{ range site.Params.Author.links }}{{ range $k, $u := . }}<li><a href="{{ $u }}" target="_blank" rel="me noopener">{{ index $labels $k | default $k }}</a></li>{{ end }}{{ end }}
+    </ul>
+    <p class="issy-copy">&copy; {{ now.Format "2006" }} {{ site.Params.Author.name }}</p>
+  </div>
+  {{ if templates.Exists "partials/extend-footer.html" }}{{ partialCached "extend-footer.html" . }}{{ end }}
+</footer>

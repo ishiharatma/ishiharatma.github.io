@@ -1,0 +1,22 @@
+{{- /*
+  content/activities/_index.md（各フィードの GitHub Actions が自動更新）から記事を取り出し、日付の新しい順に返す。
+  引数は媒体ごとの取得件数（-1 で全件）。トップでは、1日に多数投稿した媒体で埋まらないよう 2 件ずつにしている。
+  フィードの日付には年がないため、ビルド日より先の日付は前年とみなす。
+*/ -}}
+{{- $n := . -}}
+{{- $src := readFile "content/activities/_index.md" -}}
+{{- $posts := slice -}}
+{{- $months := dict "Jan" "01" "Feb" "02" "Mar" "03" "Apr" "04" "May" "05" "Jun" "06" "Jul" "07" "Aug" "08" "Sep" "09" "Oct" "10" "Nov" "11" "Dec" "12" -}}
+{{- $limit := (now.AddDate 0 0 1).Format "01-02" -}}
+{{- range slice (dict "flag" "zenn" "label" "Zenn") (dict "flag" "qiita" "label" "Qiita") (dict "flag" "devdotto" "label" "dev.to") -}}
+  {{- $label := .label -}}
+  {{- $block := findRE (printf `(?s)<!-- %s start -->.*?<!-- %s end -->` .flag .flag) $src 1 -}}
+  {{- with $block -}}
+    {{- range findRESubmatch `(?m)^- ([A-Z][a-z]{2}) (\d{2}) - \[(.+)\]\((https?://[^)\s]+)\)\s*$` (index . 0) $n -}}
+      {{- $md := printf "%s-%s" (index $months (index . 1)) (index . 2) -}}
+      {{- $year := cond (gt $md $limit) (sub now.Year 1) now.Year -}}
+      {{- $posts = $posts | append (dict "date" (time.AsTime (printf "%d-%s" $year $md)) "label" $label "title" (replace (index . 3) "`" "") "url" (index . 4)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (sort $posts "date" "desc") -}}
