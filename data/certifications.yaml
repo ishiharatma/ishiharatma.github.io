@@ -2,7 +2,7 @@
 #
 # 件数は badges / items の数から自動計算するので、数字の手修正は不要。
 #   name     : グループ名（必須）
-#   featured : true のグループは大きなバッジで先頭に表示し、件数をトップにも表示する（1グループのみ）
+#   featured : true のグループは大きなバッジで先頭に表示し、トップの件数には最初の true のグループを使う
 #   badges   : バッジ画像のリスト（alt は資格名、url は証明ページ。url は任意）
 #   items    : 画像のない資格のリスト（Markdown 可）
 - name: "AWS 認定"
@@ -28,7 +28,7 @@
       url: "https://www.credly.com/badges/b19c1f71-9945-42d8-a51e-d176c91a8f3e/public_url"
     - alt: "AWS Machine Learning Engineer Associate"
       image: "/images/aws/aws-certified-machine-learning-engineer-associate(90x90).png"
-      url: "https://www.credly.com/badges/ba825004-8b1a-49f8-a266-87d6b3fc8797/public_url"
+      url: "https://www.credly.com/badges/e9a00d50-08a4-4944-8f45-8b91d905c734/public_url"
     - alt: "AWS Solutions Architect Associate"
       image: "/images/aws/aws-certified-solutions-architect-associate(90x90).png"
       url: "https://www.credly.com/badges/9a95c5e3-5586-41f3-a310-dc56a8d464a9/public_url"
@@ -40,13 +40,26 @@
       url: "https://www.credly.com/badges/7d49f9af-18c3-4dde-853a-9ea33fd00d78/public_url"
     - alt: "AWS AI Practitioner"
       image: "/images/aws/aws-certified-ai-practitioner(90x90).png"
-      url: "https://www.credly.com/badges/7d821faa-b147-4a75-99f6-d31b8636786a/public_url"
+      url: "https://www.credly.com/badges/951de6ae-713a-4e80-9df7-41bb08543797/public_url"
     - alt: "AWS Cloud Practitioner"
       image: "/images/aws/aws-certified-cloud-practitioner(90x90).png"
       url: "https://www.credly.com/badges/95657748-4865-46b6-a0c3-e822d47334ee/public_url"
     - alt: "AWS Certified AI Business Strategist"
       image: "/images/aws/aws-certified-ai-business-strategist.png"
       url: "https://www.credly.com/badges/88420508-01ac-4c71-bc0b-ba1410a39f96/public_url"
+
+- name: "AWS 認定 Early Adopter"
+  featured: true
+  badges:
+    - alt: "AWS Certified AI Business Strategist Early Adopter"
+      image: "/images/aws/aws-certified-ai-business-strategist-early-adopter.png"
+      url: "https://www.credly.com/badges/4ac42e21-b58d-48cc-a8fa-3ae30101a2e1/public_url"
+    - alt: "AWS Machine Learning Engineer Associate Early Adopter"
+      image: "/images/aws/aws-certified-machine-learning-engineer-associate-early-adopter.png"
+      url: "https://www.credly.com/badges/ba825004-8b1a-49f8-a266-87d6b3fc8797/public_url"
+    - alt: "AWS AI Practitioner Early Adopter"
+      image: "/images/aws/aws-certified-ai-practitioner-early-adopter.png"
+      url: "https://www.credly.com/badges/7d821faa-b147-4a75-99f6-d31b8636786a/public_url"
 
 - name: "Microsoft Azure 認定"
   badges:
