@@ -1,0 +1,14 @@
+{{- /* 引数: page, compact(About 用の低いヒーロー), body(HTML) */ -}}
+<div class="issy-hero{{ if .compact }} issy-hero--compact{{ end }}">
+  <i class="issy-spot issy-spot--main" aria-hidden="true"></i><i class="issy-spot issy-spot--left" aria-hidden="true"></i>{{ if not .compact }}<i class="issy-spot issy-spot--top" aria-hidden="true"></i>{{ end }}
+  <div class="issy-in">
+    <div class="issy-hero-text">
+      <h1>{{ range $i, $n := split site.Params.Author.name " " }}{{ if $i }} {{ end }}<span>{{ $n }}</span>{{ end }}</h1>
+      {{ .body | safeHTML }}
+    </div>
+    <div class="issy-figure">
+      {{ if not .compact }}{{ partial "issy/img.html" (dict "src" "images/issy/cloud.png" "class" "issy-cloud" "alt" "" "eager" true) }}{{ partial "issy/img.html" (dict "src" "images/issy/devtools.png" "class" "issy-dev" "alt" "" "eager" true) }}{{ end }}
+      {{ partial "issy/img.html" (dict "src" "images/issy/character.png" "class" "issy-character" "alt" "ノートパソコンを持った和装のキャラクター" "eager" true) }}
+    </div>
+  </div>
+</div>

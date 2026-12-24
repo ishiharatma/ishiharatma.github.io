@@ -1,50 +1,8 @@
 ---
 title: "Card"
-showTableOfContents: false
+description: "TOMOAKI Ishihara のデジタル名刺"
 ---
-
-## Profile<!-- omit in toc -->
-
-| key      | value                                                      |
-| -------- | ---------------------------------------------------------- |
-| Name     | TOMOAKI Ishihara                                           |
-| Birthday | September 29th, 1979                                       |
-| Company  | [NTT DATA CCS CORPORATION](https://www.nttdata-ccs.co.jp/) |
-| Position | Cloud Engineer                                             |
-
-
-## Links
-
-Scan the QR code or click the image!
-
----
-GitHub
-
-[![GitHub](../images/qr-github-252.jpg)](https://ishiharatma.github.io/)
-
----
-Zenn
-
-[![Zenn](../images/qr-zenn.png)](https://zenn.dev/issy)
-
----
-Qiita
-
-[![Qiita](../images/qr-qiita.png)](https://qiita.com/issy929)
-
----
-X
-
-[![X](../images/qr-x.png)](https://x.com/issy55829654)
-
----
-LinkedIn
-
-[![LinkdedIn](../images/qr-linkedin.png)](https://www.linkedin.com/in/tomoaki-ishihara-a48232203/)
-
----
-DEV Community
-
-[![dev](../images/qr-dev.png)](https://dev.to/issy929)
-
----
+<!--
+  名前は languages.en.toml の [params.author]、リンク先と QR コードは同じ場所の links から自動生成します。
+  所属・職種は data/profile.yaml の facts です。表示は layouts/card/list.html です。
+-->

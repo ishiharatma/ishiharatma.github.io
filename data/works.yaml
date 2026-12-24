@@ -15,7 +15,13 @@
 #   repo        : ソースコードのリンク
 #     label     : ボタンラベル（例: "GitHub"）
 #     url       : URL
+#   category    : Works の絞り込みボタンに使う分類（例: "設計・運用", "学習", "イベント"。任意）
+#   featured    : true にするとトップページの「つくったもの」に表示（公開日の新しい順に最大3件。任意）
+#   summary     : トップページ用の短い説明（任意。なければ description を表示）
 - title: "AWS or Amazon Quiz"
+  category: "学習"
+  featured: true
+  summary: "サービス名の接頭辞は AWS か Amazon か。ランダム出題のクイズ。"
   description: "AWS または Amazon に関するクイズを出題するWebアプリ。問題はランダムに出題され、正解数をカウントして表示。"
   image: "/images/works/aws-or-amazon-quiz.png"
   tags: ["HTML", "JavaScript", "GitHub Pages"]
@@ -33,6 +39,7 @@
     url: "https://github.com/ishiharatma/aws-or-amazon-quiz"
 
 - title: "AWS Summit Japan 2025 ミニステージスケジュールビューアー"
+  category: "イベント"
   description: "AWS Summit Japan 2025 のミニステージ 80 件をGoogleカレンダー風UIで表示。セッション詳細モーダル・Googleカレンダー連携に対応。Amazon Q CLI で実装と記事作成を実施。"
   image: "/images/works/aws-summit-2025-viewer.png"
   tags: ["HTML", "JavaScript", "Amazon Q CLI", "GitHub Pages", "AWS Summit"]
@@ -48,6 +55,7 @@
     url: "https://github.com/ishiharatma/aws-summit-2025-viewer"
 
 - title: "JAWS DAYS 2026 タイムテーブルビューアー"
+  category: "イベント"
   description: "JAWS DAYS 2026 のタイムテーブルを見やすく表示するビューアー。公式サイトより直感的に確認できるUIを目指して作成。"
   image: "/images/works/aws-jawsdays2026-timetable-unofficial.png"
   tags: ["HTML", "JavaScript", "GitHub Pages", "JAWS"]
@@ -63,6 +71,7 @@
     url: "https://github.com/ishiharatma/aws-jawsdays2026-timetable-unofficial"
 
 - title: "AWS VPC サブネット CIDR 計算ツール"
+  category: "設計・運用"
   description: "AWS VPC のサブネット CIDR を計算するツール。VPC 設計時のサブネット分割を簡単に行える。"
   image: "/images/works/aws-vpc-subnet-calculator.png"
   tags: ["HTML", "JavaScript", "GitHub Pages", "AWS VPC"]
@@ -78,6 +87,9 @@
     url: "https://github.com/ishiharatma/aws-vpc-subnet-calculator"
 
 - title: "AWS バックアップ保持期間シミュレーター"
+  category: "設計・運用"
+  featured: true
+  summary: "ランサムウェアの潜伏期間に対して、侵入前の状態へ戻せるかを確認。"
   description: "ランサムウェアの潜伏期間に対して、バックアップの保持期間で侵入前の状態に戻せるかを確認するツール。Amazon Aurora と Amazon S3 に対応し、保護の構成と攻撃者の権限ごとに復元経路とストレージ容量を表示。日本語・英語対応。"
   image: "/images/works/aws-backup-retention-simulator.png"
   tags: ["HTML", "JavaScript", "GitHub Pages", "AWS Backup", "Amazon Aurora", "Amazon S3"]
@@ -93,6 +105,7 @@
     url: "https://github.com/ishiharatma/aws-backup-retention-simulator"
 
 - title: "cert-quiz-hub"
+  category: "学習"
   description: "資格試験ごとの学習ガイドと練習問題（クイズアプリ）をまとめた学習ハブ。さくらのAI検定、AWS Certified AI Business Strategist (AIB-C01) に対応。"
   image: "/images/works/cert-quiz-hub.png"
   tags: ["HTML", "JavaScript", "Jekyll", "GitHub Pages", "資格学習"]
@@ -105,6 +118,7 @@
     url: "https://github.com/ishiharatma/cert-quiz-hub"
 
 - title: "AWS CDK Reference Architecture"
+  category: "設計・運用"
   description: "AWS CDK を使ったリファレンスアーキテクチャのサンプル集。各種 AWS サービスの構築例をコードで確認できる。"
   image: "/images/works/aws-cdk-reference-architectures.png"
   tags: ["AWS CDK", "TypeScript", "GitHub", "Architecture"]
@@ -120,6 +134,7 @@
     url: "https://github.com/ishiharatma/aws-cdk-reference-architectures"
 
 - title: "AWS Study"
+  category: "学習"
   description: "AWS の各種サービスを学習するための解説記事集。サービスの概要や使い方をまとめたリソース。"
   image: "/images/works/aws-study.png"
   tags: ["AWS", "Study", "Articles"]
@@ -135,6 +150,9 @@
     url: "https://github.com/ishiharatma/aws-study"
 
 - title: "AWS Well-Architected Framework グラフィックレコーディング"
+  category: "学習"
+  featured: true
+  summary: "全 261 ベストプラクティスをグラレコ風に図解。検索にも対応。"
   description: "AWS Well-Architected Framework の Cloud Foundations と 6 つの柱（全 261 ベストプラクティス）をグラフィックレコーディング風に解説したインフォグラフィック。検索にも対応。"
   image: "/images/works/aws-well-architected-graphic-records.png"
   tags: ["HTML", "CSS", "JavaScript", "GitHub Pages", "Well-Architected"]

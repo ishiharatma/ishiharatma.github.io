@@ -1,0 +1,9 @@
+{{- /* 社内勉強会の累計グラフ。見出しは title、本文は Markdown で渡す */ -}}
+{{- $data := hugo.Data.profile.study_sessions -}}
+{{- $max := (index (last 1 $data) 0).total -}}
+<section class="issy-band"><div class="issy-in issy-study">
+  <div><h2 id="study">{{ .Get "title" }}</h2><p>{{ .Inner | strings.TrimSpace | markdownify }}</p></div>
+  <ol style="--n:{{ len $data }}">
+    {{ range $data }}<li><b style="--h:{{ div (mul .total 100.0) $max }}%">{{ .total }}回</b><span>{{ .date }}</span></li>{{ end }}
+  </ol>
+</div></section>

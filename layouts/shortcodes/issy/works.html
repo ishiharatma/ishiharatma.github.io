@@ -1,0 +1,31 @@
+{{- /* data/works.yaml の作品一覧。本文に置くことでサイト内検索の対象にもなる */ -}}
+{{- $works := sort hugo.Data.works "published" "desc" -}}
+{{- $cats := slice -}}
+{{- range $works }}{{ with .category }}{{ if not (in $cats .) }}{{ $cats = $cats | append . }}{{ end }}{{ end }}{{ end -}}
+{{- $items := slice -}}
+{{- range $cats }}{{ $items = $items | append (dict "name" . "count" (len (where $works "category" .))) }}{{ end -}}
+<section class="issy-band">
+  <div class="issy-in">
+    {{ partial "issy/filter.html" (dict "label" "分類で絞り込む" "all" (len $works) "items" $items) }}
+    <div class="issy-works issy-works--full">
+      {{ range $works }}
+      {{ $articles := slice }}
+      {{ with .article }}{{ $articles = $articles | append . }}{{ end }}
+      {{ range .articles }}{{ $articles = $articles | append . }}{{ end }}
+      {{ $url := or .demo.url .repo.url }}
+      <article data-kind="{{ .category }}">
+        {{ with .image }}<a href="{{ $url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="nozoom" src="{{ . | relURL }}" alt="" loading="lazy" decoding="async"></a>{{ end }}
+        <h2>{{ .title }}</h2>
+        <p class="issy-meta">{{ with .category }}<b>{{ . }}</b>{{ end }}{{ with .published }}<time datetime="{{ . }}">{{ . }}</time>{{ end }}</p>
+        {{ with .description }}<p>{{ . }}</p>{{ end }}
+        {{ with .tags }}<p class="issy-tagline">{{ delimit . "、" }}</p>{{ end }}
+        <div class="issy-links">
+          {{ with .demo }}<a class="issy-btn issy-btn--k" href="{{ .url }}" target="_blank" rel="noopener">{{ if eq .label "Demo" }}試す{{ else }}{{ .label | default "試す" }}{{ end }}</a>{{ end }}
+          {{ range $articles }}<a href="{{ .url }}" target="_blank" rel="noopener">解説（{{ .label | default "記事" }}）</a>{{ end }}
+          {{ with .repo }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label | default "GitHub" }}</a>{{ end }}
+        </div>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>

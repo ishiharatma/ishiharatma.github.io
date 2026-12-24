@@ -1,0 +1,7 @@
+<div class="issy-hero issy-hero--page">
+  <i class="issy-spot issy-spot--main" aria-hidden="true"></i><i class="issy-spot issy-spot--left" aria-hidden="true"></i>
+  <div class="issy-in">
+    <div class="issy-hero-text"><h1>{{ .Title }}</h1>{{ with .Params.lead }}<p>{{ . }}</p>{{ end }}</div>
+    <div class="issy-figure">{{ partial "issy/img.html" (dict "src" "images/issy/character.png" "class" "issy-character" "alt" "" "eager" true) }}</div>
+  </div>
+</div>

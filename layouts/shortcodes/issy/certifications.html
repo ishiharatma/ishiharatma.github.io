@@ -1,0 +1,16 @@
+<section class="issy-band issy-alt"><div class="issy-in">
+  <h2 id="certifications">資格</h2>
+  {{ range where hugo.Data.certifications "featured" true }}
+  <h3>{{ .name }}（{{ len .badges }}）</h3>
+  <ul class="issy-badges issy-badges--big">{{ partial "issy/badges.html" .badges }}</ul>
+  {{ end }}
+  {{ range where hugo.Data.certifications "featured" "ne" true }}
+  <div class="issy-certs">
+    <h3>{{ .name }}（{{ add (len (default slice .badges)) (len (default slice .items)) }}）</h3>
+    <div>
+      {{ with .badges }}<ul class="issy-badges">{{ partial "issy/badges.html" . }}</ul>{{ end }}
+      {{ with .items }}<ul class="issy-list">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>{{ end }}
+    </div>
+  </div>
+  {{ end }}
+</div></section>

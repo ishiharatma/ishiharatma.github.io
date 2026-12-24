@@ -1,0 +1,54 @@
+{{- /* トップページ。config/_default/params.toml の [homepage] layout = "issy" で有効になる */ -}}
+{{- $profile := hugo.Data.profile -}}
+<div class="issy" lang="ja">
+  {{ $body := printf `<p>%s</p><div class="issy-btns"><a class="issy-btn issy-btn--k" href="%s">作品を見る</a><a class="issy-btn" href="%s">経歴・資格を見る</a></div>` (htmlEscape .Params.lead) ("works/" | relURL) ("about/" | relURL) }}
+  {{ partial "issy/hero.html" (dict "page" . "body" $body) }}
+
+  <section class="issy-band issy-alt" aria-label="実績">
+    <div class="issy-in issy-nums">
+      {{ range where $profile.awards "stat" true }}
+        {{ $years := .years }}
+        <div><p class="issy-num">{{ len $years }}<small>{{ .unit }}</small></p><p>{{ .short }}<br>{{ (index $years 0).year }} – {{ (index (last 1 $years) 0).year }}</p></div>
+      {{ end }}
+      {{ range first 1 (where hugo.Data.certifications "featured" true) }}
+        <div><p class="issy-num">{{ len .badges }}</p><p>{{ .name }}<br>掲載中の現行バッジ</p></div>
+      {{ end }}
+      {{ with index (last 1 $profile.study_sessions) 0 }}
+        <div><p class="issy-num">{{ .total }}<small>回</small></p><p>社内 AWS 勉強会を主催<br>2022年10月から毎月</p></div>
+      {{ end }}
+    </div>
+  </section>
+
+  {{ $works := sort hugo.Data.works "published" "desc" }}
+  {{ $featured := where $works "featured" true }}
+  <section class="issy-band">
+    <div class="issy-in">
+      <div class="issy-head"><h2>つくったもの</h2><a href="{{ "works/" | relURL }}">Works をすべて見る（{{ len $works }}）</a></div>
+      <div class="issy-works">
+        {{ range first 3 (default $works $featured) }}
+          {{ $url := or .demo.url .repo.url }}
+          <article>
+            <a href="{{ $url }}" target="_blank" rel="noopener">
+              {{ with .image }}<img class="nozoom" src="{{ . | relURL }}" alt="" loading="lazy" decoding="async">{{ end }}
+              <h3>{{ .title }}</h3>
+            </a>
+            <p>{{ .summary | default .description }}</p>
+          </article>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  {{ with partial "issy/latest-posts.html" 2 }}
+  <section class="issy-band issy-band--tight">
+    <div class="issy-in">
+      <div class="issy-head"><h2>最近書いた記事</h2><a href="{{ "activities/" | relURL }}">Activities をすべて見る</a></div>
+      <ul class="issy-posts">
+        {{ range . }}
+          <li><time datetime="{{ .date.Format "2006-01-02" }}">{{ .date.Format "01/02" }}</time><b>{{ .label }}</b><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a></li>
+        {{ end }}
+      </ul>
+    </div>
+  </section>
+  {{ end }}
+</div>

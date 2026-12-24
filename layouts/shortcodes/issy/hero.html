@@ -1,0 +1,5 @@
+{{- $facts := "" -}}
+{{- range hugo.Data.profile.facts -}}
+  {{- $facts = printf `%s<div><dt>%s</dt><dd>%s</dd></div>` $facts (htmlEscape .label) (.value | markdownify) -}}
+{{- end -}}
+{{- partial "issy/hero.html" (dict "page" .Page "compact" true "body" (printf `<p>%s</p><dl class="issy-facts">%s</dl>` (.Inner | strings.TrimSpace | markdownify) $facts)) -}}

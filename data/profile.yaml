@@ -1,0 +1,96 @@
+# プロフィールデータファイル（トップと About で共用）
+# 受賞年数・勉強会の回数・資格数の表示は、このファイルと certifications.yaml から自動計算する。
+
+facts:
+  - label: "所属"
+    value: "[NTT DATA CCS](https://www.nttdata-ccs.co.jp/)"
+  - label: "職種"
+    value: "Cloud Engineer"
+  - label: "コミュニティ"
+    value: "AWS Community Builder"
+
+skills:
+  - title: "AWS の設計・構築"
+    description: "小～中規模 Web アプリケーションの設計・構築と、データベースの設計・管理。"
+    tags: ["CloudFront", "WAF", "Lambda", "API Gateway", "ECS / Fargate", "Aurora", "Athena", "PostgreSQL", "MySQL", "Oracle"]
+  - title: "IaC と CI/CD の自動化"
+    description: "インフラをコードにし、変更を安全に流す仕組みをつくる。Docker の本番運用も担当。"
+    tags: ["AWS CDK", "CloudFormation", "CodeCommit", "CodePipeline", "CodeBuild", "CodeDeploy", "Docker"]
+  - title: "上流工程とプロジェクト推進"
+    description: "現行システムの調査分析、要件定義、移行計画書の作成。職種や技術領域をまたいだ全体最適を目指す。"
+    tags: ["要件定義", "移行計画", "Backlog", "Redmine", "Slack", "Teams"]
+  - title: "発信と学習コミュニティ"
+    description: "社内勉強会の主催、参加者 100 名以上の社内講演会の企画・登壇。Zenn を中心に技術記事を執筆（2024年11月時点で月間平均 20,000 PV）。"
+    tags: ["Zenn", "Qiita", "dev.to", "GitHub", "社内勉強会"]
+
+# years の year がそのまま年表の列になる。url を付けると、その年のラベルがリンクになる。
+awards:
+  - name: "Japan AWS Top Engineers"
+    short: "Japan AWS Top Engineers"
+    stat: true
+    unit: "年連続"
+    note: "2024年は社内初の受賞"
+    years:
+      - { year: 2024, label: "受賞", url: "https://aws.amazon.com/jp/blogs/psa/2024-japan-aws-top-engineers/" }
+      - { year: 2025, label: "受賞", url: "https://aws.amazon.com/jp/blogs/psa/2025-japan-aws-top-engineers/" }
+      - { year: 2026, label: "受賞", url: "https://aws.amazon.com/jp/blogs/psa/2026-japan-aws-top-engineers/" }
+  - name: "Japan AWS All Certifications Engineers"
+    note: "2024年は社内初の受賞"
+    years:
+      - { year: 2024, label: "受賞", url: "https://aws.amazon.com/jp/blogs/psa/2024-japan-aws-all-certifications-engineers/" }
+      - { year: 2025, label: "受賞", url: "https://aws.amazon.com/jp/blogs/psa/2025-japan-all-aws-certifications-engineers/" }
+      - { year: 2026, label: "受賞", url: "https://aws.amazon.com/jp/blogs/psa/2026-japan-all-aws-certifications-engineers/" }
+  - name: "AWS Community Builder（Dev Tools）"
+    short: "AWS Community Builder"
+    stat: true
+    unit: "年目"
+    note: "2025年の認定者 1,007人、うち日本人 69人。[制度の紹介](https://aws.amazon.com/jp/developer/community/community-builders/) / [マイページ](https://builder.aws.com/community/@issy929)"
+    years:
+      - { year: 2025, label: "認定" }
+      - { year: 2026, label: "更新" }
+
+# 累計開催回数。最後の行がトップの数字になる。
+study_sessions:
+  - { date: "2023/10", total: 12 }
+  - { date: "2024/10", total: 24 }
+  - { date: "2025/10", total: 36 }
+  - { date: "2026/10", total: 48 }
+
+# 受賞と勉強会の回数は上の欄で扱うため、ここには書かない。
+timeline:
+  - year: 2026
+    items:
+      - "社内で AI 活用のための相談コミュニティ「生成AIよもやま会」を発足（6月）"
+  - year: 2025
+    items:
+      - "社内初の AWS BuilderCards 体験会（1回目）を主催"
+  - year: 2024
+    items:
+      - "ArcGIS Enterprise を AWS 上で構築・IaC 化"
+      - "受賞を受けた社内講演会を企画・登壇（9月、参加者 100 名以上）"
+      - "CCoE 設立活動に参加"
+      - "社内スペシャリスト制度の見直しに参画・助言"
+      - "社内 AWS 検証環境のアカウントセキュリティポリシー策定を支援"
+  - year: 2023
+    items:
+      - "オンプレ案件に早期レビュー環境として AWS 活用を提案・構築（遠隔顧客との月次レビューを実現）"
+      - "Figma を導入し、プロトタイプによる画面レビューの生産性を向上"
+      - "社内 AWS 案件のレビュー・相談を担当"
+  - year: 2022
+    items:
+      - "**AWS CDK** による IaC を導入"
+      - "eラーニング SaaS とのシングルサインオンに Keycloak を採用（Amazon ECS / Fargate）"
+      - "月次 AWS 社内勉強会を発足（10月）"
+      - "Zenn での勉強会記事投稿を開始"
+  - year: 2021
+    items:
+      - "自社 AI システムと連携した画像解析システムの AWS インフラ構築"
+      - "CloudFormation による IaC を導入"
+      - "CodeCommit / CodePipeline による CI/CD を導入"
+  - year: 2017
+    items:
+      - "AWS 案件をきっかけに AWS スキルの独自習得を開始"
+  - year: 2004
+    items:
+      - "新卒入社"
+      - "アプリケーション開発・データベース設計・オンプレサーバー導入・プロジェクトリーダー等を担当"

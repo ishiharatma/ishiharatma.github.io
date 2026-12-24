@@ -1,0 +1,4 @@
+{{- range . -}}
+{{- $img := printf `<img class="nozoom" src="%s" alt="%s" title="%s" width="90" height="90" loading="lazy" decoding="async">` (.image | relURL) (htmlEscape .alt) (htmlEscape .alt) -}}
+<li>{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ $img | safeHTML }}</a>{{ else }}{{ $img | safeHTML }}{{ end }}</li>
+{{- end -}}
