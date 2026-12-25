@@ -44,16 +44,16 @@ lead: "Zenn・Qiita・dev.to に書いた記事の新着です。各媒体のフ
 
 ## Dev.to
 <!-- devdotto start -->
+- Dec 25 - [AWS CDK 100 Drill Exercises: Index & Progress (#021-#030)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-index-progress-021-030-1cae)
+- Dec 25 - [AWS CDK 100 Drill Exercises #030: FIS Chaos Engineering on Multi-AZ Networking — When ASG's Health Check Can't Tell a Partition From a Termination](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-030-fis-chaos-engineering-on-multi-az-networking-when-asgs-health-7h0)
+- Dec 25 - [AWS CDK 100 Drill Exercises #029: FIS Chaos Engineering on a Step Functions Saga — There's No FIS Action for Step Functions, So Target the Lambdas Instead](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-029-fis-chaos-engineering-on-a-step-functions-saga-theres-no-fis-3k4m)
+- Dec 25 - [AWS CDK 100 Drill Exercises #028: FIS Chaos Engineering on SQS + Lambda — Faking a Concurrency Knob That Was Never There](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-028-fis-chaos-engineering-on-sqs-lambda-faking-a-concurrency-knob-1dn6)
+- Dec 25 - [AWS CDK 100 Drill Exercises #026: FIS Chaos Engineering on a Serverless API — Two Actions That Look Right but Don't Exist](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-026-fis-chaos-engineering-on-a-serverless-api-two-actions-that-look-4afd)
+- Dec 25 - [AWS CDK 100 Drill Exercises #027: FIS Chaos Engineering on EC2 ASG + Aurora — When a Chaos Test Doesn't Test What You Think](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-027-fis-chaos-engineering-on-ec2-asg-aurora-when-a-chaos-test-4kj5)
 - Dec 17 - [AWS CDK 100 Drill Exercises #025: FIS Chaos Engineering on ECS Fargate + Aurora — the SSM Sidecar Nobody Tells You About](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-025-fis-chaos-engineering-on-ecs-fargate-aurora-the-ssm-sidecar-55bb)
 - Dec 17 - [AWS CDK 100 Drill Exercises #021: Delegating Private Hosted Zones Across VPCs with Route 53 Resolver](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-021-delegating-private-hosted-zones-across-vpcs-with-route-53-resolver-3me5)
 - Dec 17 - [AWS CDK 100 Drill Exercises #024: ALB OIDC Authentication Backed by Keycloak on ECS Fargate](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-024-alb-oidc-authentication-backed-by-keycloak-on-ecs-fargate-21nn)
 - Dec 17 - [AWS CDK 100 Drill Exercises #023: An Amazon Bedrock Agentic Code Review Gate in ECS Fargate CI/CD](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-023-an-amazon-bedrock-agentic-code-review-gate-in-ecs-fargate-cicd-1co)
 - Dec 17 - [AWS CDK 100 Drill Exercises #022: Three Ways to Wire API Gateway to Lambda](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-022-three-ways-to-wire-api-gateway-to-lambda-2al0)
 - Dec 14 - [AWS Well-Architected Framework Now Splits into Cloud Foundations and Cloud Workloads](https://dev.to/aws-builders/aws-well-architected-framework-now-splits-into-cloud-foundations-and-cloud-workloads-43p3)
-- Dec 13 - [AWS CDK 100 Drill Exercises: Index & Progress (#011-#020)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-index-progress-011-020-4j34)
-- Dec 13 - [AWS CDK 100 Drill Exercises #020: Hybrid DNS with Route 53 Resolver Inbound/Outbound Endpoints](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-020-hybrid-dns-with-route-53-resolver-inboundoutbound-endpoints-1p2e)
-- Dec 13 - [AWS CDK 100 Drill Exercises #017: ECR Cross-Region Replication — Pre-Creating the Destination So It Keeps Its Own Lifecycle Policy](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-017-ecr-cross-region-replication-pre-creating-the-destination-so-it-2lfj)
-- Dec 13 - [AWS CDK 100 Drill Exercises #018: One Backup Plan, Four Resource Types — AWS Backup Cross-Region (Tokyo Osaka)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-018-one-backup-plan-four-resource-types-aws-backup-cross-region-5f27)
-- Dec 13 - [AWS CDK 100 Drill Exercises #016: One WAF Report, Two Query Engines — CloudWatch Logs Insights vs Athena UNNEST](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-016-one-waf-report-two-query-engines-cloudwatch-logs-insights-vs-3eap)
-- Dec 13 - [AWS CDK 100 Drill Exercises #015: A Lambda-Free Mock API — Wiring API Gateway Straight Into S3](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-015-a-lambda-free-mock-api-wiring-api-gateway-straight-into-s3-3dhe)
 <!-- devdotto end -->
