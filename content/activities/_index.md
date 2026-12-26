@@ -44,6 +44,11 @@ lead: "Zenn・Qiita・dev.to に書いた記事の新着です。各媒体のフ
 
 ## Dev.to
 <!-- devdotto start -->
+- Dec 26 - [AWS CDK 100 Drill Exercises #032: Semantic Search on DynamoDB Native Vector Search — No OpenSearch Needed](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-032-semantic-search-on-dynamodb-native-vector-search-no-opensearch-4gk8)
+- Dec 26 - [AWS CDK 100 Drill Exercises #035: EventBridge Custom Bus — Prove Which Events Land Where (and Which Land Nowhere)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-035-eventbridge-custom-bus-prove-which-events-land-where-and-which-53b9)
+- Dec 26 - [AWS CDK 100 Drill Exercises #034: Cognito + API Gateway — Why Your Token Gets a 401](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-034-cognito-api-gateway-why-your-token-gets-a-401-174g)
+- Dec 26 - [AWS CDK 100 Drill Exercises #031: ARC Zonal Shift — The Real Fix for Auto Scaling's Blind Spot](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-031-arc-zonal-shift-the-real-fix-for-auto-scalings-blind-spot-i45)
+- Dec 26 - [AWS CDK 100 Drill Exercises #033: CDK Pipelines — A Pipeline That Updates Itself](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-033-cdk-pipelines-a-pipeline-that-updates-itself-3pe2)
 - Dec 25 - [AWS CDK 100 Drill Exercises: Index & Progress (#021-#030)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-index-progress-021-030-1cae)
 - Dec 25 - [AWS CDK 100 Drill Exercises #030: FIS Chaos Engineering on Multi-AZ Networking — When ASG's Health Check Can't Tell a Partition From a Termination](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-030-fis-chaos-engineering-on-multi-az-networking-when-asgs-health-7h0)
 - Dec 25 - [AWS CDK 100 Drill Exercises #029: FIS Chaos Engineering on a Step Functions Saga — There's No FIS Action for Step Functions, So Target the Lambdas Instead](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-029-fis-chaos-engineering-on-a-step-functions-saga-theres-no-fis-3k4m)
@@ -51,9 +56,4 @@ lead: "Zenn・Qiita・dev.to に書いた記事の新着です。各媒体のフ
 - Dec 25 - [AWS CDK 100 Drill Exercises #026: FIS Chaos Engineering on a Serverless API — Two Actions That Look Right but Don't Exist](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-026-fis-chaos-engineering-on-a-serverless-api-two-actions-that-look-4afd)
 - Dec 25 - [AWS CDK 100 Drill Exercises #027: FIS Chaos Engineering on EC2 ASG + Aurora — When a Chaos Test Doesn't Test What You Think](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-027-fis-chaos-engineering-on-ec2-asg-aurora-when-a-chaos-test-4kj5)
 - Dec 17 - [AWS CDK 100 Drill Exercises #025: FIS Chaos Engineering on ECS Fargate + Aurora — the SSM Sidecar Nobody Tells You About](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-025-fis-chaos-engineering-on-ecs-fargate-aurora-the-ssm-sidecar-55bb)
-- Dec 17 - [AWS CDK 100 Drill Exercises #021: Delegating Private Hosted Zones Across VPCs with Route 53 Resolver](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-021-delegating-private-hosted-zones-across-vpcs-with-route-53-resolver-3me5)
-- Dec 17 - [AWS CDK 100 Drill Exercises #024: ALB OIDC Authentication Backed by Keycloak on ECS Fargate](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-024-alb-oidc-authentication-backed-by-keycloak-on-ecs-fargate-21nn)
-- Dec 17 - [AWS CDK 100 Drill Exercises #023: An Amazon Bedrock Agentic Code Review Gate in ECS Fargate CI/CD](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-023-an-amazon-bedrock-agentic-code-review-gate-in-ecs-fargate-cicd-1co)
-- Dec 17 - [AWS CDK 100 Drill Exercises #022: Three Ways to Wire API Gateway to Lambda](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-022-three-ways-to-wire-api-gateway-to-lambda-2al0)
-- Dec 14 - [AWS Well-Architected Framework Now Splits into Cloud Foundations and Cloud Workloads](https://dev.to/aws-builders/aws-well-architected-framework-now-splits-into-cloud-foundations-and-cloud-workloads-43p3)
 <!-- devdotto end -->
