@@ -28,3 +28,9 @@ jobs:
           git add .
           git commit -m "docs: update zenn feed"
           git push
+      # GITHUB_TOKEN による push では GitHub Pages のビルドが起動しないため、明示的に起動する
+      - name: trigger site build
+        if: steps.zenn.outputs.changed == true && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run gh-pages.yml --ref main
